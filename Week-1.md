@@ -59,8 +59,11 @@ https://gist.github.com/jendiamond/8861e9a399fb0ccb023fdeb2b3b12d61
 ---
 
 ## TUESDAY, June 27, 2017
-
-
+### Persona for the User 
+###  Name Options
+LoveLA
+###  Visual Inspiration
+https://1q.com/
 
 ---
 
