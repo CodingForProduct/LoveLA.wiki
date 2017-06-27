@@ -9,10 +9,8 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 ## SUNDAY, June 25, 2017
 
-We all met at Philosophie for the first session.
-
-[Links to slides](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
-[Links from the slides](https://github.com/CodingForProduct/cfp_website/wiki/week-1-links)
++ [Links to slides](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
++ [Links from the slides](https://github.com/CodingForProduct/cfp_website/wiki/week-1-links)
 
 ### Lectures
 
@@ -21,6 +19,8 @@ We all met at Philosophie for the first session.
 1. Intro to lean/agile - Lara Fedoroff
 1. Intro to product design - Lara Fedoroff
 1. Basic git workflow for group projects - Wai Yin
++ [Links to slides](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
++ [Links from the slides](https://github.com/CodingForProduct/cfp_website/wiki/week-1-links)
 
 ### Goals for the Week
 
