@@ -1,9 +1,9 @@
 # [Coding For Product](https://github.com/CodingForProduct/cfp_website)
 
-## Week 1 - JUNE 25 / July 1
+# Week 2 - July 2 / 8
 SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 -------|--------|---------|-----------|----------|--------|----------
-[25](https://github.com/jendiamond/venjen/wiki/Week-1#sunday-june-7-2017) | [26](https://github.com/jendiamond/venjen/wiki/Week-1#monday-june-26-2017) | [27](https://github.com/jendiamond/venjen/wiki/Week-1#tuesday-june-27-2017) | [28](https://github.com/jendiamond/venjen/wiki/Week-1#wednesday-june-28-2017) | [29](https://github.com/jendiamond/venjen/wiki/Week-1#thursday-june-29-2017) | [30](https://github.com/jendiamond/venjen/wiki/Week-1#friday-june-12-2017) | [1](https://github.com/jendiamond/venjen/wiki/Week-1#saturday-july-13-2017)
+[2](https://github.com/jendiamond/venjen/wiki/Week-1#sunday-july-7-2017) | [3](https://github.com/jendiamond/venjen/wiki/Week-1#monday-july-3-2017) | [4](https://github.com/jendiamond/venjen/wiki/Week-1#tuesday-july-4-2017) | [5](https://github.com/jendiamond/venjen/wiki/Week-1#wednesday-july-5-2017) | [6](https://github.com/jendiamond/venjen/wiki/Week-1#thursday-july-6-2017) | [7](https://github.com/jendiamond/venjen/wiki/Week-1#friday-july-7-2017) | [8](https://github.com/jendiamond/venjen/wiki/Week-1#saturday-july-8-2017)
 
 ---
 
@@ -25,3 +25,42 @@ We all met at Philosophie for the second session.
 
 - [ ] Start coding
 - [ ] Pick a persistence strategy
+
+---
+
+## MONDAY, july 3, 2017
+
+
+
+---
+
+## TUESDAY, july 4, 2017
+
+
+
+---
+
+## WEDNESDAY, july 5, 2017
+
+
+
+---
+
+## THURSDAY, july 6, 2017
+
+
+
+---
+
+## FRIDAY, july 7, 2017
+
+
+
+---
+
+## SATURDAY, July 8, 2017
+
+
+
+---
+
