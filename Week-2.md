@@ -9,7 +9,13 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 ## SUNDAY, July 2, 2017
 
-We all met at Philosophie for the second session.
+
+### Our Tech stack
+### Sketches/wireframes for the project
+### User test the sketches/wireframes
+### Tasks in the backlog
+### README
+
 
 ## Lectures
 
