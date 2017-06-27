@@ -9,6 +9,7 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 ## SUNDAY, July 2, 2017
 
+---
 
 ### Our Tech stack
 ### Sketches/wireframes for the project
@@ -16,6 +17,7 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 ### Tasks in the backlog
 ### README
 
+---
 
 ## Lectures
 
