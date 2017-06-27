@@ -70,11 +70,13 @@ https://1q.com/
 ## WEDNESDAY, June 28, 2017
 
 
-
 ---
 
 ## THURSDAY, June 29, 2017
 
+
+### Data Sets
+https://data.lacity.org/profile/jendiamond/rt44-ey7h
 
 
 ---
