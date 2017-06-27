@@ -28,31 +28,31 @@ We all met at Philosophie for the second session.
 
 ---
 
-## MONDAY, july 3, 2017
+## MONDAY, July 3, 2017
 
 
 
 ---
 
-## TUESDAY, july 4, 2017
+## TUESDAY, July 4, 2017
 
 
 
 ---
 
-## WEDNESDAY, july 5, 2017
+## WEDNESDAY, July 5, 2017
 
 
 
 ---
 
-## THURSDAY, july 6, 2017
+## THURSDAY, July 6, 2017
 
 
 
 ---
 
-## FRIDAY, july 7, 2017
+## FRIDAY, July 7, 2017
 
 
 
