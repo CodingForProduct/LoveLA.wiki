@@ -32,6 +32,8 @@ Wai Yin and Lara Fedoroff presented.
 
 Afterwards a group of us took the Metro down to the food court at [Santa Monica Place](http://www.santamonicaplace.com/), had dinner and chatted.
 
+We decided on React, Rails, and an external API. To be further determined by our project.
+
 ---
 
 ## MONDAY, June 26, 2017
