@@ -1,5 +1,5 @@
 # Coding for Product - Team VenJen-Engine
-file:///home/jendiamond/Desktop/venjen-engine_logosm.png
+![https://www.pinterest.com/pin/151363237458970184/]
 
 Summer 2017 coding workshop presented by Philosophie and Women Who Code.
 
