@@ -9,9 +9,6 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 ## SUNDAY, June 25, 2017
 
-+ [Links to slides](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
-+ [Links from the slides](https://github.com/CodingForProduct/cfp_website/wiki/week-1-links)
-
 ### Lectures
 
 1. Intro to web apps - Wai Yin
