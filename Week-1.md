@@ -35,7 +35,7 @@ Afterwards a group of us took the Metro down to the food court at [Santa Monica 
 We decided on React, Rails, and an external API. To be further determined by our project.
 
 ### Goal for Monday
-- [ ] Each come up with 3 ideas for the app
+- [x] Each come up with 3 ideas for the app
 
 ---
 
@@ -43,15 +43,18 @@ We decided on React, Rails, and an external API. To be further determined by our
 
 We decided to go with:
 ### Places to go & Things to do at each Metro stop
-Connect with Yelp? or Google?
-http://www.laweekly.com/arts/something-cool-to-do-at-every-stop-on-the-metro-red-line-6552993
-http://www.pasadenastarnews.com/events/20160229/21-things-to-do-along-the-new-gold-line-train-route
+Users can add places  
+Connect with Yelp? or Google?  
+http://www.laweekly.com/arts/something-cool-to-do-at-every-stop-on-the-metro-red-line-6552993  
+http://www.pasadenastarnews.com/events/20160229/21-things-to-do-along-the-new-gold-line-train-route  
 http://www.discoverlosangeles.com/blog/go-metro-and-go-everywhere-la
 
-Persona
-User 
-Name Options
-Inspiration
+https://gist.github.com/jendiamond/8861e9a399fb0ccb023fdeb2b3b12d61
+
+### Goal for Tuesday
+- [ ] Persona for the User 
+- [ ] Name Options
+- [ ] Inspiration
 
 ---
 
