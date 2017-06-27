@@ -10,5 +10,5 @@
 
 ### Goals
 
--[ ] Start coding
--[ ] Pick a persistence strategy
+- [ ] Start coding
+- [ ] Pick a persistence strategy
