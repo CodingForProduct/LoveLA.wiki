@@ -14,7 +14,7 @@ We all met at Philosophie for the first session.
 [Links to slides](https://drive.google.com/drive/folders/0B7_O-60DlbGBUXpSWjRBZGtvV3c)
 [Links from the slides](https://github.com/CodingForProduct/cfp_website/wiki/week-1-links)
 
-###Lectures
+### Lectures
 
 1. Intro to web apps - Wai Yin
 1. Basic to project management tools for group work - Wai Yin
@@ -24,11 +24,11 @@ We all met at Philosophie for the first session.
 
 ### Goals for the Week
 
-1. Pick a tech stack
-1. Create sketches/wireframes for the project
-1. User test the sketches/wireframes
-1. Add tasks to the backlog
-1. Add info about your project to the README
+- [ ] Pick a tech stack
+- [ ] Create sketches/wireframes for the project
+- [ ] User test the sketches/wireframes
+- [ ] Add tasks to the backlog
+- [ ] Add info about your project to the README
 
 
 Wai Yin and Lara Fedoroff presented.
