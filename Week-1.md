@@ -1,4 +1,5 @@
-# [Coding For Product](https://github.com/CodingForProduct/cfp_website) - Week 1 - June 25 / July 1
+# [Coding For Product](https://github.com/CodingForProduct/cfp_website) 
+## Week 1 - June 25 / July 1
 
 SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 -------|--------|---------|-----------|----------|--------|----------
