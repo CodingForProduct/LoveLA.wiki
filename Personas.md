@@ -2,7 +2,7 @@
 
 ---
 
-We identified three groups of Users. Locals, Tourists,and Families.   that the needs of Locals and Tourists only differ by whether or not they are traveling with children. 
+We identified three groups of Users. Locals, Tourists and Families.   that the needs of Locals and Tourists only differ by whether or not they are traveling with children. 
 
 ---
 
