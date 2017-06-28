@@ -1,7 +1,7 @@
-## Group A - Locals 
-## Group B - Tourists 
-## Group C - Locals with Families 
+# Groups - Locals - Tourists - Families
+We identified that the needs of Locals and Tourists only differ by whether or not they are traveling with children. 
 
+# Group - Locals 
 ![](https://silverlakeblog.com/wp-content/uploads/2016/06/SFC-Space-Jam-Couple-Eating-LR.jpg)
 ## Jackie & Brandon - Group A
 ### User Story 
@@ -58,16 +58,16 @@ They like to eat out for breakfast or dinner one weekend day.
 They generally make plans last minute according to how they feel and decide what to do and where to go on the same day.
 
 ---
----
+# Group - Tourists 
 ![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
 ## Laura & Lizzy - Group B 
 ### User Story
-Age: 57, 20
-Occupation: Vacationing Office Worker, Business Student at Georgia State University
-Status: Single mom, single daughter
-Location: Los Angeles
-+ Visiting L.A. from Atlanta.
-+ Lizzy is a student living on campus.
+**Age**: 57, 20  
+**Occupation**: Vacationing Office Worker, Business Student at Georgia State University  
+**Status**: Single mom, single daughter  
+**Location**: Los Angeles  
++ Visiting L.A. from Atlanta  
++ Lizzy is a student living on campus  
 + This is the first vacation they have taken together since Lizzy went to college
 + Lizzy is interested in movies and entertainment
 + Laura likes museums and concerts
@@ -82,12 +82,12 @@ Location: Los Angeles
 + avoid costly car rentals
 
 ### User Influencers
-Internal: 
+#### Internal: 
 + glorified image of LA from movies, tv, other media 
 + They don't want the expense of renting a car
 + They don't want to be a burden on their relatives
 
-External: 
+#### External: 
 + Lizzy is excited about sharing her travel experiences with her friends when she returns home.
 + Laura has several colleagues at work who travel and they encouraged her to make the trip.
 
@@ -95,35 +95,36 @@ External:
 + They want to experience as much of the city as possible without wasting time in traffic 
 + They want to have a unique and memorable experience  
 
+---
+
+# Group - Family Specific
+
 
 ---
 
 To ensure your personas are accurate representations of your users and have the support of your stakeholders throughout the process, you should:
-+ Conduct user research: Answer the following questions: Who are your users and why are they using the system? What behaviors, assumptions, and expectations color their view of the system?
-+ Condense the research: Look for themes/characteristics that are specific, relevant, and universal to the system and its users.
-+ Brainstorm: Organize elements into persona groups that represent your target users. Name or classify each group.
-+ Refine: Combine and prioritize the rough personas. Separate them into primary, secondary, and, if necessary, complementary categories. You should have roughly 3-5 personas and their identified characteristics.
-+ Make them realistic: Develop the appropriate descriptions of each personas background, motivations, and expectations. Do not include a lot of personal information. Be relevant and serious; humor is not appropriate.
++ **Conduct user research**: Answer the following questions: Who are your users and why are they using the system? What behaviors, assumptions, and expectations color their view of the system?
++ **Condense the research**: Look for themes/characteristics that are specific, relevant, and universal to the system and its users.
++ **Brainstorm**: Organize elements into persona groups that represent your target users. Name or classify each group.
++ **Refine**: Combine and prioritize the rough personas. Separate them into primary, secondary, and, if necessary, complementary categories. You should have roughly 3-5 personas and their identified characteristics.
++ **Make the personas realistic**: Develop the appropriate descriptions of each personas background, motivations, and expectations. Do not include a lot of personal information. Be relevant and serious; humor is not appropriate.
 
 ---
 
 ## Questions to Ask During Persona Development
-
-### The following questions and areas of discussion will help you construct a snapshot of the visitors to your site
-+ Objective   Questions
-+ Define the Purpose/
+The following questions and areas of discussion will help you construct a snapshot of the visitors to your site
++ Objective
++ Define the Purpose
 + Vision for the Site
 + What is the purpose of the site?
 + What are the goals of the site?
 
-### Describe the User   Personal
-
+### Describe the User - Personal
 + What is the age of your person?
 + What is the gender of your person?
 + What is the highest level of education this person has received?
 
-### Professional
-
+### Describe the User - Profession
 + How much work experience does your person have?
 + What is your person’s professional background?  
 + Why will they come to the site? (User needs, interests, and goals)
@@ -131,7 +132,6 @@ To ensure your personas are accurate representations of your users and have the 
 + When and where will users access the site? (User environment and context)
 
 ### Technical
-
 + What technological devices does your person use on a regular basis?
 + What software and/or applications does your person use on a regular basis?
 + Through what technological device does your user primarily access the web for information?
@@ -144,14 +144,7 @@ To ensure your personas are accurate representations of your users and have the 
 + What are his needs?
 
 ### Elements of a Persona
-
-### Personas generally include the following key pieces of information:
-
-
----
-
-https://gist.github.com/jendiamond/d7075c88a70e47e9fcd40fc59dd8dbf6
-
+Personas generally include the following key pieces of information:
 + Persona Group (i.e. web manager)
 + Fictional name
 + Job titles and major responsibilities
@@ -173,3 +166,6 @@ Separate them into primary, secondary, and, if necessary, complementary categori
 You should have roughly 3-5 personas and their identified characteristics.
 
 ---
+
+https://www.usability.gov/how-to-and-tools/methods/personas.html  
+https://gist.github.com/jendiamond/d7075c88a70e47e9fcd40fc59dd8dbf6  
