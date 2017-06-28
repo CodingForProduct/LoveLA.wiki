@@ -3,7 +3,7 @@
 ## Group C - Locals with Families 
 
 ![](https://silverlakeblog.com/wp-content/uploads/2016/06/SFC-Space-Jam-Couple-Eating-LR.jpg)
-## Jackie & Brandon 
+## Jackie & Brandon - Group A
 ### User Story 
 **Age**: 40 - 38  
 **Occupations**: Jackie-Garden Designer  Brandon- Writer  
@@ -60,7 +60,7 @@ They generally make plans last minute according to how they feel and decide what
 ---
 ---
 ![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
-## Laura & Lizzy
+## Laura & Lizzy - Group B 
 ### User Story
 Age: 57, 20
 Occupation: Vacationing Office Worker, Business Student at Georgia State University
