@@ -1,4 +1,4 @@
-## [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#locals) - [Tourists](https://github.com/CodingForProduct/venjen/wiki/Personas#group---tourists) - [Families](https://github.com/CodingForProduct/venjen/wiki/Personas#group---families)
+## [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#locals) - [Tourists](https://github.com/CodingForProduct/venjen/wiki/Personas#tourists) - [Families](https://github.com/CodingForProduct/venjen/wiki/Personas#group---families)
 
 ---
 
