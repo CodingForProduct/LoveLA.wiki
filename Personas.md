@@ -1,9 +1,12 @@
-# Groups - Locals - Tourists - Families
+# Personas
+## Groups - [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#group---locals) - [Tourists]()- [Families]()
 We identified that the needs of Locals and Tourists only differ by whether or not they are traveling with children. 
 
-# Group - Locals 
+---
+
+## Group - Locals 
 ![](https://silverlakeblog.com/wp-content/uploads/2016/06/SFC-Space-Jam-Couple-Eating-LR.jpg)
-## Jackie & Brandon - Group A
+## Jackie & Brandon
 ### User Story 
 **Age**: 40 - 38  
 **Occupations**: Jackie-Garden Designer  Brandon- Writer  
@@ -17,20 +20,27 @@ We identified that the needs of Locals and Tourists only differ by whether or no
 + They are open to finding new experiences.
 
 ### Metro Use
-Both Jackie and Brandon were avid subway riders in New York before they moved to Los Angeles.  
-They both have ridden the Metro here and have also used the buses for transportation to previous jobs.  
-They don't use the Metro to get to work any more.
-They like riding the train as it give them a feeling of connection to the city.
++ Both Jackie and Brandon were avid subway riders in New York before they moved to Los Angeles.  
++ They both have ridden the Metro here and have also used the buses for transportation to previous jobs.  
++ They don't use the Metro to get to work any more.
++ They like riding the Metro as it give them a feeling of connection to the city.
 
 ### User Motivation
-They like to explore their city.  
-They like to feel green by not driving.  
-They like to go places and not worry about or pay for parking. 
-They use Lyft for short trips but would rather take the Metro for longer rides and then use Lyft if they need to.
-They are more likely to be riding the Metro together.
++ They like to explore their city.  
++ They like to feel green by not driving.  
++ They like to go places and not worry about or pay for parking. 
++ They use Lyft for short trips but would rather take the Metro for longer rides and then use Lyft if they need to.
++ They are more likely to be riding the Metro together.
 
 ### User Influence
+#### Internal 
++ Riding a train is different and romantic
++ The train goes a lot of place they are interested in going
++ They want to remember that they live in a city by using the public transit 
 
+#### External 
++ They have read some local news articles about the Metro and are curious
++ Parking in Downtown, Santa Monica and Universal City Walk is expensive
 
 ### User Goals
 + As Jackie & Brandon, we want to take the metro, so that we can go out and get a few drinks and not worry about driving.  
@@ -40,27 +50,25 @@ They are more likely to be riding the Metro together.
 + As Jackie & Brandon, I want ___, so that ____  
 
 ### Phone & Phone Skills
++ They both use Android phones.  
++ They are very familiar with using a smart phone but only use a few primary apps like Yelp, Shazam, Strava, Maps, Instagram, Groupon and Lyft.
 
-They both use Android phones.  
-They are very familiar with using a smart phone but only use a few primary apps like Yelp, Shazam, Strava, Maps, Instagram, Groupon and Lyft.
+### Computer, Internet Use
+**Jackie** owns a MacBook, and a Google tablet which she shares with Brandon. She uses the internet to conduct the majority of her preliminary research on plants and gardening techniques as well as to design the sketches for the gardens. Jackie also streams all of her music and she watches movies online since she does not want to own a TV. She thinks TV’s are outdated and she does not want to waste her time watching shows she has not chosen herself. 
 
-### Computer, Internet and TV Use
-
-Jackie owns a MacBook, and a Google tablet which she shares with Brandon. She uses the internet to conduct the majority of her preliminary research on plants and gardening techniques as well as to design the sketches for the gardens. Jackie also streams all of her music and she watches movies online since she does not want to own a TV. She thinks TV’s are outdated and she does not want to waste her time watching shows she has not chosen herself. 
-
-Brandon also owns a MacBook
+**Brandon** also owns a MacBook. He uses it for work, to write so he tries to stay off it at night. During the day he browses web sights and reads news articles in addition to using it as a writing tool. He will watch shows with Jackie on her tablet in bed sometimes.
 
 ### A Typical Weekend
-
 Jackie & Brandon get up at 9:30 am.  
 They usually both have separate plans during the day but connect in the early evening on Saturday to go out.  
 They like to eat out for breakfast or dinner one weekend day.  
 They generally make plans last minute according to how they feel and decide what to do and where to go on the same day.
 
 ---
-# Group - Tourists 
+
+## Group - Tourists 
 ![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
-## Laura & Lizzy - Group B 
+## Laura & Lizzy
 ### User Story
 **Age**: 57, 20  
 **Occupation**: Vacationing Office Worker, Business Student at Georgia State University  
@@ -76,18 +84,21 @@ They generally make plans last minute according to how they feel and decide what
 
 ### User Motivations
 + Easy access to entertainment 
-+ get the most out of precious vacation time
-+ avoid getting lost
-+ avoid wasting time sitting in traffic
-+ avoid costly car rentals
++ Get the most out of precious vacation time
++ Avoid getting lost
++ Avoid wasting time sitting in traffic
++ Avoid costly car rentals
+
+### Metro Use
+
 
 ### User Influencers
-#### Internal: 
-+ glorified image of LA from movies, tv, other media 
+#### Internal 
++ Glorified image of LA from movies, tv, other media 
 + They don't want the expense of renting a car
 + They don't want to be a burden on their relatives
 
-#### External: 
+#### External 
 + Lizzy is excited about sharing her travel experiences with her friends when she returns home.
 + Laura has several colleagues at work who travel and they encouraged her to make the trip.
 
@@ -95,9 +106,51 @@ They generally make plans last minute according to how they feel and decide what
 + They want to experience as much of the city as possible without wasting time in traffic 
 + They want to have a unique and memorable experience  
 
+### The Vacation Plan
+
+### Phone & Phone Skills
+
+### Computer, Internet Use
+
+
 ---
 
-# Group - Family Specific
+## Group - Family Specific
+![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
+
+### User Story
+**Ages**:   
+**Occupations**:   
+**Status**:   
+**Location**: Los Angeles  
++ 
++   
++ 
++ 
+
+### User Motivations
++ 
++   
++ 
++ 
+
+### User Influencers
+#### Internal: 
++ 
++   
++ 
++ 
+
+#### External: 
++ 
++   
++ 
++ 
+
+### User Goals
++ 
++   
++ 
 
 
 ---
