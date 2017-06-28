@@ -99,6 +99,7 @@ They want to see very specific things and go specific places. They probably have
 + Avoid costly car rentals
 
 ### Metro Use
++ Both are new to Metro 
 + Laura drives to work
 + Lizzy takes public transportation (MARTA)
 
@@ -114,6 +115,8 @@ They want to see very specific things and go specific places. They probably have
 + Laura has several colleagues at work who travel and they encouraged her to make the trip.
 
 ### User Goals
++ As Laura and Lizzy, we want to take the Metro to avoid LA traffic 
++ As Laura and Lizzy, we want to take the Metro to avoid parking costs and drama 
 + As Laura and Lizzy, we want to see a variety of activities of interest that are accessible through LA Metro 
 + As Laura and Lizzy, we want to see the nearest LA Metro stops and schedules  
 + As Laura and Lizzy, we want to plan a unique and memorable experience  
@@ -127,11 +130,15 @@ They want to see very specific things and go specific places. They probably have
 + They are interested in casual dining 
 
 ### Phone & Phone Skills
-+ Both have smart phones 
-
++ Laura has an android
++ Lizzy uses an iPhone 
++ Laura uses her phone for calls, email, texting, camera and Yelp 
++ In addition to the above, Lizzy uses SnapChat, Facebook, Twitter and Instagram 
+ 
 ### Computer, Internet Use
+**Laura** uses a PC at work and has a Windows Laptop at home. At home she enjoys playing games on her laptop, like Solitaire and Mahjongg. She also uses email on her laptop to stay in touch with friends and family. 
 
-
+**Lizzy** has a Macbook Air for school and personal use. She does research and drafts her term papers using the Mac. She has her own blog around lifestyle and fashion, which she is using to develop her brand and build an online following. Occasionally she uses Twitter on her laptop to post tweets to attract followers to her blog.
 ---
 
 # Families
