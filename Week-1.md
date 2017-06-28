@@ -60,8 +60,66 @@ https://gist.github.com/jendiamond/8861e9a399fb0ccb023fdeb2b3b12d61
 
 ## TUESDAY, June 27, 2017
 ### Persona for the User 
+https://github.com/CodingForProduct/venjen/wiki/Personas
+
 ###  Name Options
-LoveLA
++ LoveLA
++ Metro Adventure
++ SightSee
++ Metro Traveler
++ TransitTourist 
++ Attractions
++ Vacation
++ Metro in Motion
++ Passage
++ Passenger
++ Visitor
++ Voyager
++ Trip
++ Excursion
++ Rover
++ Trek
++ Guest
++ Wanderer
++ Cosmopolitan
++ Fare
++ Mission Metro
++ Metro Patrol
++ Roam
++ Traveler
++ Voyager
++ Ecotourist
++ Mover
++ Sojourn
++ Tour
++ Visit
++ Trailblaze
++ Guide
++ Introduce
++ Launch
++ Colonize
++ Discover
++ Explore
++ Contributor
++ Path-Finder
++ Pave the way
++ Streamline
++ Modern Metro
++ Facilitate
++ Efficient
++ Options
++ Hit the high spots
++ Selection
++ Advantage
++ 
++ 
+
+
+Be a Tourist or be a Guest in you home town
+Get to know your town
+
+Be a Pioneer
+
 ###  Visual Inspiration
 https://1q.com/
 
