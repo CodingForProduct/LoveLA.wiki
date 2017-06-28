@@ -192,7 +192,8 @@ Families whether local or tourist have specific needs based on the fact that the
 + Besides calling, they use Facebook, Yelp, Camera and Banking apps 
 
 ### Computer, Internet Use 
-The Amayas have a PC at home that everyone uses. The oldest daughter uses it to do homework and to play computer games on the weekends. **Alex** only uses it on occasion. **Norma** uses it to do banking and to do occasional research. She also uses it to teach her daughters on various topics, including reading, math and science. 
+The Amayas have a PC at home that everyone uses. The oldest daughter uses it to do homework and to play computer games on the weekends. **Alex**only uses it on occasion. **Norma**uses it to do banking and to do occasional research. She also uses it to teach her daughters on various topics, including reading, math and science. 
+
 ---
 
 # Persona Development
