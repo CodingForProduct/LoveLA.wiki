@@ -125,6 +125,11 @@ To ensure your personas are accurate representations of your users and have the 
 
 ### Personas generally include the following key pieces of information:
 
+
+---
+
+https://gist.github.com/jendiamond/d7075c88a70e47e9fcd40fc59dd8dbf6
+
 + Persona Group (i.e. web manager)
 + Fictional name
 + Job titles and major responsibilities
