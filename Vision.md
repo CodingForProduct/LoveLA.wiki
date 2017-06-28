@@ -4,7 +4,8 @@
 Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rover | Trek | Guest | Wanderer | Cosmopolitan | Fare | Roam | Traveler | Voyager | Ecotourist | Mover | Sojourn | Tour | Visit | Trailblaze | Guide | Introduce | Launch | Colonize | Discover | Explore | Contributor | Path-Finder | Pave the way | Streamline | Modern Metro | Facilitate | Efficient | Options | Hit the high spots | Selection | Advantage
 
 
-## What is the purpose of the site?
+## What is the purpose of the app?
+The purpose of this app is to facilitate the discovery and exploration of Los Angeles by the patrons of the Metro. The app will display the local attractions of the city at any given Metro stop. This will give locals and tourists a streamlined path to discovery.
 
 People who live in Los Angeles and the surrounding areas who want to be a tourist in their own town. They want to explore new things, discover interesting places and take advantage of all the adventures the city they live in offers. They know the area they live in but Los Angeles is a big city that changes often.
 
@@ -14,12 +15,13 @@ Families whether local or tourist have specific needs based on the fact that the
 
 
 ## What are the goals of the site?
-
++ Informational
 
 
 ### Why will the User come to the site? (User needs, interests, and goals)
-
-
++ Ease of use
++ Accumulated resources in one place
++ Possibility of a new discovery
 
 ### Where (or from whom) else is this person getting information about your issue or similar programs or services?
 
