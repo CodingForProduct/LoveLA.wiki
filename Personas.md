@@ -1,3 +1,7 @@
+Group A - Locals
+Group B - Tourists
+Group C - Locals with Families
+
 ![](https://silverlakeblog.com/wp-content/uploads/2016/06/SFC-Space-Jam-Couple-Eating-LR.jpg)
 ## Jackie & Brandon 
 ### User Story 
@@ -61,7 +65,14 @@ They generally make plans last minute according to how they feel and decide what
 Age: 57, 20
 Occupation: Vacationing Office Worker, Business Student at Georgia State University
 Status: Single mom, single daughter
-Location: Visiting Los Angeles from Atlanta
+Location: Los Angeles
++ Visiting L.A. from Atlanta.
++ Lizzy is a student living on campus.
++ This is the first vacation they have taken together since Lizzy went to college
++ Lizzy is interested in movies and entertainment
++ Laura likes museums and concerts
++ They have relatives in the city but want to be independent
++ They want a unique experience
 
 ### User Motivations
 + Easy access to entertainment 
