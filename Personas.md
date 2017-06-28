@@ -1,11 +1,16 @@
-# Personas
-## Groups - [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#group---locals) - [Tourists](https://github.com/CodingForProduct/venjen/wiki/Personas#group---tourists) - [Families]()
-We identified that the needs of Locals and Tourists only differ by whether or not they are traveling with children. 
+[Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#group---locals) - [Tourists](https://github.com/CodingForProduct/venjen/wiki/Personas#group---tourists) - [Families]()
 
 ---
 
-## Group - Locals 
+We identified three groups of Users. Locals, Tourists,and Families.   that the needs of Locals and Tourists only differ by whether or not they are traveling with children. 
+
+---
+
+# Locals 
+People who live in Los Angeles and the surrounding areas who want to be a tourist in their own town. They want to explore new things, discover interesting places and take advantage of all the adventures the city they live in offers. They know the area they live in but Los Angeles is a big city that changes often.
+
 ![](https://silverlakeblog.com/wp-content/uploads/2016/06/SFC-Space-Jam-Couple-Eating-LR.jpg)
+
 ## Jackie & Brandon
 ### User Story 
 **Age**: 40 - 38  
@@ -67,6 +72,8 @@ They generally make plans last minute according to how they feel and decide what
 ---
 
 ## Group - Tourists 
+They want to see very specific things and go specific places. They probably have an itinerary and limited time. They don't know the area and need a guide. They have probably done some research but are open to making interesting discoveries.
+
 ![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
 ## Laura & Lizzy
 ### User Story
@@ -115,7 +122,8 @@ They generally make plans last minute according to how they feel and decide what
 
 ---
 
-## Group - Family Specific
+## Group - Families
+Families whether local or tourist have specific needs based on the fact that they have children. Their options are very different and the choices they make about where to go and what to see are often based on cost, time limits and interest from a childs' perspective.
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
 ## Family Name
 ### User Story
