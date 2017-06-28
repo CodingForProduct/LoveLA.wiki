@@ -1,11 +1,41 @@
 # Vision for the Site
+
+#### Inspiration words
+Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rover | Trek | Guest | Wanderer | Cosmopolitan | Fare | Roam | Traveler | Voyager | Ecotourist | Mover | Sojourn | Tour | Visit | Trailblaze | Guide | Introduce | Launch | Colonize | Discover | Explore | Contributor | Path-Finder | Pave the way | Streamline | Modern Metro | Facilitate | Efficient | Options | Hit the high spots | Selection | Advantage
+
+
 ## What is the purpose of the site?
-The purpose is to 
+
+People who live in Los Angeles and the surrounding areas who want to be a tourist in their own town. They want to explore new things, discover interesting places and take advantage of all the adventures the city they live in offers. They know the area they live in but Los Angeles is a big city that changes often.
+
+They want to see very specific things and go specific places. They probably have an itinerary and limited time. They don't know the area and need a guide. They have probably done some research but are open to making interesting discoveries.
+
+Families whether local or tourist have specific needs based on the fact that they have children. Their options and the choices they make about where to go and what to see are often based on cost, time limits and interest from a child's perspective.
+
+
 ## What are the goals of the site?
+
+
+
 ### Why will the User come to the site? (User needs, interests, and goals)
+
+
+
 ### Where (or from whom) else is this person getting information about your issue or similar programs or services?
+
+
+
 ### When and where will users access the site? (User environment and context)
+
+
+
 ### What software and/or applications does your person use on a regular basis?
+
+
+
 ### What technological devices does your person use on a regular basis?
 
+
+
 https://www.usability.gov/how-to-and-tools/methods/personas.html
+
