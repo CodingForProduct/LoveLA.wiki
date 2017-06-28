@@ -135,10 +135,10 @@ Families whether local or tourist have specific needs based on the fact that the
 **Status**:   
 **Location**: Los Angeles  
 **Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)  
-+ 
++  
 +   
-+
-+ 
++  
++  
 
 ### User Motivations
 + 
@@ -164,10 +164,9 @@ Families whether local or tourist have specific needs based on the fact that the
 +   
 + 
 
-
 ---
 
-## Persona Development
+# Persona Development
 To ensure your personas are accurate representations of your users and have the support of your stakeholders throughout the process, you should:
 + **Conduct user research**: Answer the following questions: Who are your users and why are they using the system? What behaviours, assumptions, and expectations color their view of the system?
 + **Condense the research**: Look for themes/characteristics that are specific, relevant, and universal to the system and its users.
