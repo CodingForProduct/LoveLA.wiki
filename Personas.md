@@ -55,7 +55,7 @@ They generally make plans last minute according to how they feel and decide what
 
 ---
 ---
-
+![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
 ## Laura & Lizzy
 ### User Story
 Age: 57, 20
