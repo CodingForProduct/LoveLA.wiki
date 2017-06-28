@@ -130,6 +130,7 @@ I looked through all 403 data sets in LOS ANGELES OPEN DATA and these were the o
 
 ## WEDNESDAY, June 28, 2017
 
+https://www.google.com/search?client=ubuntu&channel=fs&q=github+projects&ie=utf-8&oe=utf-8
 https://github.com/CodingForProduct/venjen/projects/1
 
 ---
