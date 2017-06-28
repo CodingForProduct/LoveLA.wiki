@@ -146,9 +146,9 @@ They want to see very specific things and go specific places. They probably have
 Families whether local or tourist have specific needs based on the fact that they have children. Their options and the choices they make about where to go and what to see are often based on cost, time limits and interest from a child's perspective.
 
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
-## Family Name
+## The Amayas
 ### User Story
-**Ages**:   
+**Ages**:   36, 32, 8, 13
 **Occupations**:   
 **Status**:   
 **Location**: Los Angeles  
