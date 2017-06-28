@@ -1,5 +1,5 @@
 # Personas
-## Groups - [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#group---locals) - [Tourists]()- [Families]()
+## Groups - [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#group---locals) - [Tourists]() - [Families]()
 We identified that the needs of Locals and Tourists only differ by whether or not they are traveling with children. 
 
 ---
