@@ -148,7 +148,7 @@ Families whether local or tourist have specific needs based on the fact that the
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
 ## The Amayas
 ### User Story
-**Ages**:   34, 32, 7, 5
+**Ages**:   34, 32, 7, 5 
 **Occupations**:  Alex-Appliance Repair Technician, Norma-Bank Teller 
 **Status**:   Married with children 
 **Location**: Los Angeles  
@@ -176,7 +176,7 @@ Families whether local or tourist have specific needs based on the fact that the
 #### Internal: 
 + Traveling together as a family can be fun 
 + Using Metro is an inexpensive option 
-+ Using Metro together is an opportunity to bond with our kids 
++ Using Metro together is an opportunity to bond with their kids 
 
 #### External: 
 + Their neighbors, who also have kids, have shared their positive experiences using Metro
@@ -184,15 +184,15 @@ Families whether local or tourist have specific needs based on the fact that the
 + LA Traffic makes moving around the city practically impossible  
 
 ### User Goals
-+ 
-+   
-+ 
++ As Alex and Norma, we want to take the Metro with our daughters to access a variety of family activities in LA, so our kids can learn to love this city as we do.
++  As Alex and Norma, we want to use the Metro to safely travel to recreational venues without having to sit in traffic or scramble to find parking, so we can focus on having fun together.   
++ As Alex and Norma, we want to easily find Metro stops and schedules, so we can plan regular activities with our family and friends. 
 
 ---
 
 # Persona Development
 To ensure your personas are accurate representations of your users and have the support of your stakeholders throughout the process, you should:
-+ **Conduct user research**: Answer the following questions: Who are your users and why are they using the system? What behaviours, assumptions, and expectations color their view of the system?
++ **Conduct user research**: Answer the following questions: Who are your users and why are they using the system? What behaviors, assumptions, and expectations color their view of the system?
 + **Condense the research**: Look for themes/characteristics that are specific, relevant, and universal to the system and its users.
 + **Brainstorm**: Organize elements into persona groups that represent your target users. Name or classify each group.
 + **Refine**: Combine and prioritize the rough personas. Separate them into primary, secondary, and, if necessary, complementary categories. You should have roughly 3-5 personas and their identified characteristics.
@@ -244,7 +244,7 @@ Personas generally include the following key pieces of information:
 
 ### User Research
 + Who are your users and why are they using the app? 
-+ What behaviours, assumptions, and expectations color their view of the app?
++ What behaviors, assumptions, and expectations color their view of the app?
 
 ### Persona groups 
 + Groups that represent your target users.  
