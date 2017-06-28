@@ -57,45 +57,22 @@ They generally make plans last minute according to how they feel and decide what
 ---
 
 ##
-![](file:///home/jendiamond/Desktop/CUZa4GPUsAA6sNN.jpg)
-##  Luis and Blanca
-### User Story 
-**Age**: 22 - 21  
-**Occupation**: Learning Programming / Learning Programming  
-**Status**: Girlfriend/Boyfriend  
-**Location**: Echo Park  
-+ They both grew up here.
-+ They have been together for 6 months. They met at a Meetup  
-+ They are both studying so they go to a lot of coffee shops and Meetups.  
-+ Blanca lives with her Mom.
-+ Luis lives with his family.                                                                                                                                     
-+ They like to go out on the weekends and some weekdays.  
-+ They have a variety of interests like music, programming, rock shows, art galleries, they enjoy a lively bar, the movies.
-+ They are open to finding new experiences.
+### User Story
+Age: 35
+Occupation: Vacationing Office Worker
+Status: Married with kids
+Location: Los Angeles
 
-### User Motivation
-They like to explore their city.  
-Neither of them have their own car. They have use of one but it's not their own so it is not always a reliable choice.  
+### User Motivations
+Easy access to entertainment, get the most out of precious vacation time, avoid getting lost, avoid wasting time sitting in traffic, avoid costly car rentals
 
-### User Influence
-
-
+### User Influencers
+Internal: glorified image of LA from movies, tv, other media
+External: spouse, kids
 ### User Goals
-Why is the user going to use this app? What are the Users' needs?
-As Brandon & Jackie, I want ___, so that ____
+Experience as much of the city as possible without wasting time in traffic
+Have a memorable experience  
 
-+ As Brandon & Jackie, we want to take the metro, so that we can go out and get a few drinks and not worry about driving.  
-+ As Brandon & Jackie, we want to take the metro to recapture the feeling of living in our previous city New York.
-+ As Brandon & Jackie, I want to take the metro, so that ____  
-+ As Brandon & Jackie, I want ___, so that ____  
-+ As Brandon & Jackie, I want ___, so that ____  
-
-
-
----
-
-http://laist.com/2013/07/26/metro_adventures_what_to_do_on_the_red_line.php  
-http://laist.com/2013/07/12/metro_adventures_what_to_do_on_the_gold_line.php
 
 ---
 
