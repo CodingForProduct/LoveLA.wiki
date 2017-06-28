@@ -1,4 +1,4 @@
-## [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#group---locals) - [Tourists](https://github.com/CodingForProduct/venjen/wiki/Personas#group---tourists) - [Families]()
+## [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#group---locals) - [Tourists](https://github.com/CodingForProduct/venjen/wiki/Personas#group---tourists) - [Families](https://github.com/CodingForProduct/venjen/wiki/Personas#group---families)
 
 ---
 
@@ -17,6 +17,7 @@ People who live in Los Angeles and the surrounding areas who want to be a touris
 **Occupations**: Jackie-Garden Designer  Brandon- Writer  
 **Status**: Married, no children  
 **Location**: Eagle Rock  
+**Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)
 + Moved to L.A. from New York.
 + They have been together for many years.  
 + They used to be hipsters but now have day jobs.  
@@ -81,6 +82,7 @@ They want to see very specific things and go specific places. They probably have
 **Occupation**: Vacationing Office Worker, Business Student at Georgia State University  
 **Status**: Single mom, single daughter  
 **Location**: Los Angeles  
+**Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)
 + Visiting L.A. from Atlanta  
 + Lizzy is a student living on campus  
 + This is the first vacation they have taken together since Lizzy went to college
@@ -122,7 +124,7 @@ They want to see very specific things and go specific places. They probably have
 
 ---
 
-## Group - Families
+## Families
 Families whether local or tourist have specific needs based on the fact that they have children. Their options are very different and the choices they make about where to go and what to see are often based on cost, time limits and interest from a childs' perspective.
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
 ## Family Name
@@ -131,6 +133,7 @@ Families whether local or tourist have specific needs based on the fact that the
 **Occupations**:   
 **Status**:   
 **Location**: Los Angeles  
+**Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)
 + 
 +   
 +
@@ -163,6 +166,7 @@ Families whether local or tourist have specific needs based on the fact that the
 
 ---
 
+## Persona Development
 To ensure your personas are accurate representations of your users and have the support of your stakeholders throughout the process, you should:
 + **Conduct user research**: Answer the following questions: Who are your users and why are they using the system? What behaviors, assumptions, and expectations color their view of the system?
 + **Condense the research**: Look for themes/characteristics that are specific, relevant, and universal to the system and its users.
@@ -170,7 +174,6 @@ To ensure your personas are accurate representations of your users and have the 
 + **Refine**: Combine and prioritize the rough personas. Separate them into primary, secondary, and, if necessary, complementary categories. You should have roughly 3-5 personas and their identified characteristics.
 + **Make the personas realistic**: Develop the appropriate descriptions of each personas background, motivations, and expectations. Do not include a lot of personal information. Be relevant and serious; humor is not appropriate.
 
----
 
 ## Questions to Ask During Persona Development
 The following questions and areas of discussion will help you construct a snapshot of the visitors to your site
