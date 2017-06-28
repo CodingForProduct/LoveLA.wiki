@@ -56,19 +56,27 @@ They generally make plans last minute according to how they feel and decide what
 ---
 ---
 
-##
+## Laura & Lizzy
 ### User Story
-Age: 35
-Occupation: Vacationing Office Worker
-Status: Married with kids
-Location: Los Angeles
+Age: 57, 20
+Occupation: Vacationing Office Worker, Business Student at Georgia State University
+Status: Single mom, single daughter
+Location: Visiting Los Angeles from Atlanta
 
 ### User Motivations
-Easy access to entertainment, get the most out of precious vacation time, avoid getting lost, avoid wasting time sitting in traffic, avoid costly car rentals
++ Easy access to entertainment 
++ get the most out of precious vacation time
++ avoid getting lost
++ avoid wasting time sitting in traffic
++ avoid costly car rentals
 
 ### User Influencers
-Internal: glorified image of LA from movies, tv, other media
-External: spouse, kids
+Internal: 
++ glorified image of LA from movies, tv, other media 
+
+External: 
++ peers: co-workers, fellow studuents
+
 ### User Goals
 Experience as much of the city as possible without wasting time in traffic
 Have a memorable experience  
