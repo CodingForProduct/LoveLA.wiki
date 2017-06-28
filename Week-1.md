@@ -66,13 +66,13 @@ https://gist.github.com/jendiamond/8861e9a399fb0ccb023fdeb2b3b12d61
 
 ## TUESDAY, June 27, 2017
 
-### Persona for the User 
+### [Persona for the User](https://github.com/CodingForProduct/venjen/wiki/Personas)
 https://github.com/CodingForProduct/venjen/wiki/Personas
 
-## Vision for the App
+## [Vision for the App](https://github.com/CodingForProduct/venjen/wiki/Vision)
 https://github.com/CodingForProduct/venjen/wiki/Vision
 
-### Name Options
+### [Name Options](https://github.com/CodingForProduct/venjen/issues/8)
 + LoveLA
 + Metro Adventure
 + SightSee
@@ -91,27 +91,13 @@ Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rove
 + Be a Pioneer  
 + Discover LA  
 
-###  Visual Inspiration
+### Visual Inspiration
 + https://1q.com/
 + http://www.blackplaques.com/
 + https://itunes.apple.com/us/app/street-art-london-geo-street/id471746725?ls=1&mt=8
 
 ### Datasets
-+ https://performance-lacity.data.socrata.com/Government/Community-Garden-Locations-in-the-City-of-Los-Ange/5c7p-j4qf
-+ https://performance-lacity.data.socrata.com/Government/Farmers-Market-Locations-in-City-of-Los-Angeles/2jee-ck6s
-+ http://www.discoverlosangeles.com/blog/los-angeles-public-transit
-+ http://www.discoverlosangeles.com/explore
-+ http://www.discoverlosangeles.com/blog/go-metro-and-go-everywhere-la
-+ http://www.discoverlosangeles.com/blog/100-free-things-do-los-angeles
-+ http://www.discoverlosangeles.com/blog/hidden-gems-downtown-los-angeles
-+ http://www.discoverlosangeles.com/blog/walking-tour-sawtelle-japantown
-+ http://www.discoverlosangeles.com/blog/guide-noho-arts-district
-+ http://www.discoverlosangeles.com/blog/discover-los-angeles-street-art-car-free
-+ http://www.discoverlosangeles.com/blog/discover-downtown-los-angeles-car-free
-+ http://neighborhoods.discoverlosangeles.com/
-+ http://www.discoverlosangeles.com/blog/dining-metro
-+ http://www.discoverlosangeles.com/tourism
-+ https://www.discoverlosangeles.com/user/470917
+https://github.com/CodingForProduct/venjen/wiki/Resources#datasets
 
 Los Angeles is a destination unlike any other: it’s the entertainment capital of the world, offering 75 miles of sunny coastline, a flourishing Downtown, lifestyle playgrounds for the rich and famous, acclaimed restaurants, trend-setting art and fashion scenes, and internationally flavored neighborhoods. With so much to see and do, it can be overwhelming. Fortunately, Los Angeles provides numerous ways to explore the city, whether it’s driving on iconic streets and scenic drives, riding the Metro Rail, or pedaling along hundreds of miles of bike paths. The best way to begin exploring LA is to learn about its vibrant regions — each one a destination in itself, filled with memorable experiences and unique attractions. For those with disabilities, LA offers convenient access to transportation and attractions.
 
