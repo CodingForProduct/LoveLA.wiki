@@ -148,21 +148,22 @@ Families whether local or tourist have specific needs based on the fact that the
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
 ## The Amayas
 ### User Story
-**Ages**:   36, 32, 8, 13
-**Occupations**:   
-**Status**:   
+**Ages**:   34, 32, 7, 5
+**Occupations**:  John-Appliance Repair Technician, Norma-Bank Teller 
+**Status**:   Married with children
 **Location**: Los Angeles  
 **Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)  
-+  
-+   
-+  
-+  
++ Native to Los Angeles
++ They like to plan outdoor activities with their daughters  
++ They are avid Dodger fans and love going to games
++ They like participating in play dates with their neighbors who also have kids 
++ They enjoy parks, sporting events, amusement parks and community activities as family outings
 
 ### User Motivations
-+ 
-+   
-+ 
-+ 
++ They like spending time together 
++ They don't like the hassle of driving 
++ They don't want to have to pay for parking 
++ They want to teach their daughters how to use public transportation
 
 ### User Influencers
 #### Internal: 
