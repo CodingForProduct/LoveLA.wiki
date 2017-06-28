@@ -59,15 +59,19 @@ https://gist.github.com/jendiamond/8861e9a399fb0ccb023fdeb2b3b12d61
 ---
 
 ## TUESDAY, June 27, 2017
+
 ### Persona for the User 
 https://github.com/CodingForProduct/venjen/wiki/Personas
 
-###  Name Options
+## Vision for the App
+https://github.com/CodingForProduct/venjen/wiki/Vision
+
+### Name Options
 + LoveLA
 + Metro Adventure
 + SightSee
 + Metro Traveler
-+ TransitTourist
++ Transit Tourist
 + Mission Metro
 + Metro Patrol
 + Metro in Motion
@@ -75,6 +79,7 @@ https://github.com/CodingForProduct/venjen/wiki/Personas
 #### Inspirational Words
 Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rover | Trek | Guest | Wanderer | Cosmopolitan | Fare | Roam | Traveler | Voyager | Ecotourist | Mover | Sojourn | Tour | Visit | Trailblaze | Guide | Introduce | Launch | Colonize | Discover | Explore | Contributor | Path-Finder | Pave the way | Streamline | Modern Metro | Facilitate | Efficient | Options | Hit the high spots | Selection | Advantage
 
+#### Tag Lines
 + Be a Tourist in you home town  
 + Get to know your town  
 + Be a Pioneer  
@@ -84,8 +89,8 @@ Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rove
 + https://1q.com/
 + http://www.blackplaques.com/
 + https://itunes.apple.com/us/app/street-art-london-geo-street/id471746725?ls=1&mt=8
-![](file:///home/jendiamond/Desktop/blackplaques.png)
 
+### Datasets
 + https://performance-lacity.data.socrata.com/Government/Community-Garden-Locations-in-the-City-of-Los-Ange/5c7p-j4qf
 + https://performance-lacity.data.socrata.com/Government/Farmers-Market-Locations-in-City-of-Los-Angeles/2jee-ck6s
 + http://www.discoverlosangeles.com/blog/los-angeles-public-transit
@@ -101,15 +106,25 @@ Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rove
 + http://www.discoverlosangeles.com/blog/dining-metro
 + http://www.discoverlosangeles.com/tourism
 + https://www.discoverlosangeles.com/user/470917
+
 Los Angeles is a destination unlike any other: it’s the entertainment capital of the world, offering 75 miles of sunny coastline, a flourishing Downtown, lifestyle playgrounds for the rich and famous, acclaimed restaurants, trend-setting art and fashion scenes, and internationally flavored neighborhoods. With so much to see and do, it can be overwhelming. Fortunately, Los Angeles provides numerous ways to explore the city, whether it’s driving on iconic streets and scenic drives, riding the Metro Rail, or pedaling along hundreds of miles of bike paths. The best way to begin exploring LA is to learn about its vibrant regions — each one a destination in itself, filled with memorable experiences and unique attractions. For those with disabilities, LA offers convenient access to transportation and attractions.
 
-### Data sets
-I looked through all 403 data sets in LOS ANGELES OPEN DATA and these were the only ones that look potentially interesting
+### Data Set Reesearch
+I looked through all 403 data sets in LOS ANGELES OPEN DATA and these were the only ones that look potentially interesting. @jendiamond
 + https://data.lacity.org/browse
 + https://data.lacity.org/A-Livable-and-Sustainable-City/What-s-Happening-LA-Calendar-Dataset/d3th-bqdk
 + https://data.lacity.org/A-Livable-and-Sustainable-City/Events-from-LA-Festival-Guide-2014/acy8-72w9
 + https://data.lacity.org/A-Livable-and-Sustainable-City/Library-Branches/a4nt-4gca
 + https://data.lacity.org/A-Livable-and-Sustainable-City/What-s-Happening-LA-Calender-Type-of-Event-Categor/si79-fpzd
+
+
+### Goal for Wednesday
+- [ ] Wireframe drawings - Jen
+- [ ] GitHub Project Discovery - Jen
+- [ ] Finish Personas - Venetya / Jen
+- [ ] Sketch/Invision Tutorial - Venetya
+- [ ] Update Wiki - Jen
+- [ ] 7pm Stand up
 
 ---
 
