@@ -2,7 +2,7 @@
 
 ---
 
-We identified three groups of Users. Locals, Tourists and Families.   that the needs of Locals and Tourists only differ by whether or not they are traveling with children. 
+We identified three groups of Users. Locals, Tourists and Families. We discovered that the needs of Locals and Tourists only differ by whether or not they are travelling with children. 
 
 ---
 
@@ -125,7 +125,7 @@ They want to see very specific things and go specific places. They probably have
 ---
 
 ## Families
-Families whether local or tourist have specific needs based on the fact that they have children. Their options are very different and the choices they make about where to go and what to see are often based on cost, time limits and interest from a childs' perspective.
+Families whether local or tourist have specific needs based on the fact that they have children. Their options are very different and the choices they make about where to go and what to see are often based on cost, time limits and interest from a childs perspective.
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
 ## Family Name
 ### User Story
@@ -168,7 +168,7 @@ Families whether local or tourist have specific needs based on the fact that the
 
 ## Persona Development
 To ensure your personas are accurate representations of your users and have the support of your stakeholders throughout the process, you should:
-+ **Conduct user research**: Answer the following questions: Who are your users and why are they using the system? What behaviors, assumptions, and expectations color their view of the system?
++ **Conduct user research**: Answer the following questions: Who are your users and why are they using the system? What behaviours, assumptions, and expectations color their view of the system?
 + **Condense the research**: Look for themes/characteristics that are specific, relevant, and universal to the system and its users.
 + **Brainstorm**: Organize elements into persona groups that represent your target users. Name or classify each group.
 + **Refine**: Combine and prioritize the rough personas. Separate them into primary, secondary, and, if necessary, complementary categories. You should have roughly 3-5 personas and their identified characteristics.
@@ -220,14 +220,14 @@ Personas generally include the following key pieces of information:
 
 ### User Research
 + Who are your users and why are they using the app? 
-+ What behaviors, assumptions, and expectations color their view of the app?
++ What behaviours, assumptions, and expectations color their view of the app?
 
 ### Persona groups 
-Groups that represent your target users.  
-Name & classify each group.  
-Combine and prioritize the personas.  
-Separate them into primary, secondary, and, if necessary, complementary categories.  
-You should have roughly 3-5 personas and their identified characteristics.
++ Groups that represent your target users.  
++ Name & classify each group.  
++ Combine and prioritize the personas.  
++ Separate them into primary, secondary, and, if necessary, complementary categories.  
++ You should have roughly 3-5 personas and their identified characteristics.
 
 ---
 
