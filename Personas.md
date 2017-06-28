@@ -115,11 +115,10 @@ They want to see very specific things and go specific places. They probably have
 + Laura has several colleagues at work who travel and they encouraged her to make the trip.
 
 ### User Goals
-+ As Laura and Lizzy, we want to take the Metro to avoid LA traffic 
-+ As Laura and Lizzy, we want to take the Metro to avoid parking costs and drama 
-+ As Laura and Lizzy, we want to see a variety of activities of interest that are accessible through LA Metro 
-+ As Laura and Lizzy, we want to see the nearest LA Metro stops and schedules  
-+ As Laura and Lizzy, we want to plan a unique and memorable experience  
++ As Laura and Lizzy, we want to take the Metro to avoid LA traffic, so we can be relaxed  
++ As Laura and Lizzy, we want to take the Metro, so we can avoid the cost and drama of parking  
++ As Laura and Lizzy, we want to see a variety of activities of interest that are accessible through LA Metro, so we can plan a unique and memorable experience  
++ As Laura and Lizzy, we want to see the nearest LA Metro stops and schedules, so we can choose the most convenient activities   
 
 ### The Vacation Plan
 + They are staying at a modest AirBnB near downtown
@@ -146,11 +145,11 @@ They want to see very specific things and go specific places. They probably have
 Families whether local or tourist have specific needs based on the fact that they have children. Their options and the choices they make about where to go and what to see are often based on cost, time limits and interest from a child's perspective.
 
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
-## The Amayas
-### User Story
-**Ages**:   34, 32, 7, 5 
-**Occupations**:  Alex-Appliance Repair Technician, Norma-Bank Teller 
-**Status**:   Married with children 
+## The Amayas 
+### User Story 
+**Ages**:   34, 32, 7, 5  
+**Occupations**:  Alex-Appliance Repair Technician, Norma-Bank Teller  
+**Status**:   Married with children  
 **Location**: Los Angeles  
 **Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)  
 + Native to Los Angeles
@@ -188,6 +187,12 @@ Families whether local or tourist have specific needs based on the fact that the
 +  As Alex and Norma, we want to use the Metro to safely travel to recreational venues without having to sit in traffic or scramble to find parking, so we can focus on having fun together.   
 + As Alex and Norma, we want to easily find Metro stops and schedules, so we can plan regular activities with our family and friends. 
 
+### Phone & Phone Skills  
++ Alex and Norma both have Android phones 
++ Besides calling, they use Facebook, Yelp, Camera and Banking apps 
+
+### Computer, Internet Use 
+The Amayas have a PC at home that everyone uses. The oldest daughter uses it to do homework and to play computer games on the weekends. **Alex** only uses it on occasion. **Norma** uses it to do banking and to do occasional research. She also uses it to teach her daughters on various topics, including reading, math and science. 
 ---
 
 # Persona Development
