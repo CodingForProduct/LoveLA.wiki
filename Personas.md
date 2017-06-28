@@ -1,6 +1,6 @@
-# Group A - Locals 
-# Group B - Tourists 
-# Group C - Locals with Families 
+## Group A - Locals 
+## Group B - Tourists 
+## Group C - Locals with Families 
 
 ![](https://silverlakeblog.com/wp-content/uploads/2016/06/SFC-Space-Jam-Couple-Eating-LR.jpg)
 ## Jackie & Brandon 
