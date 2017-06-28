@@ -137,8 +137,8 @@ They want to see very specific things and go specific places. They probably have
  
 ### Computer, Internet Use
 **Laura** uses a PC at work and has a Windows Laptop at home. At home she enjoys playing games on her laptop, like Solitaire and Mahjongg. She also uses email on her laptop to stay in touch with friends and family. 
+**Lizzy** has a Macbook Air for school and personal use. She does research and drafts her term papers using the Mac. She has her own blog around lifestyle and fashion, which she is using to develop her brand and build an online following. Occasionally she uses Twitter on her laptop to post tweets to attract followers to her blog. 
 
-**Lizzy** has a Macbook Air for school and personal use. She does research and drafts her term papers using the Mac. She has her own blog around lifestyle and fashion, which she is using to develop her brand and build an online following. Occasionally she uses Twitter on her laptop to post tweets to attract followers to her blog.
 ---
 
 # Families
