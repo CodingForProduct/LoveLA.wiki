@@ -79,12 +79,12 @@ They want to see very specific things and go specific places. They probably have
 ## Laura & Lizzy
 ### User Story
 **Age**: 52, 20  
-**Occupation**: Librarian, Business Student at Georgia State University  
-**Status**: Single mom (divorced), single daughter  
+**Occupation**: Librarian, College Student   
+**Status**: Single mom (divorced), daughter  
 **Location**: Los Angeles  
 **Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)
 + Visiting L.A. from Atlanta  
-+ Lizzy is a student living on campus  
++ Lizzy is a Junior at Georgia State University, living on campus  
 + This is the first vacation they have taken together since Lizzy went to college
 + Lizzy is interested in movies and entertainment
 + Laura likes museums and concerts
