@@ -84,13 +84,16 @@ Location: Los Angeles
 ### User Influencers
 Internal: 
 + glorified image of LA from movies, tv, other media 
++ They don't want the expense of renting a car
++ They don't want to be a burden on their relatives
 
 External: 
-+ peers: co-workers, fellow students
++ Lizzy is excited about sharing her travel experiences with her friends when she returns home.
++ Laura has several colleagues at work who travel and they encouraged her to make the trip.
 
 ### User Goals
-+ Experience as much of the city as possible without wasting time in traffic 
-+ Have a memorable experience  
++ They want to experience as much of the city as possible without wasting time in traffic 
++ They want to have a unique and memorable experience  
 
 
 ---
