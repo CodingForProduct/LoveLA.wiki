@@ -4,8 +4,8 @@ We identified that the needs of Locals and Tourists only differ by whether or no
 
 ---
 
-## Group - Locals 
 ![](https://silverlakeblog.com/wp-content/uploads/2016/06/SFC-Space-Jam-Couple-Eating-LR.jpg)
+## Group - Locals 
 ## Jackie & Brandon
 ### User Story 
 **Age**: 40 - 38  
@@ -66,8 +66,8 @@ They generally make plans last minute according to how they feel and decide what
 
 ---
 
-## Group - Tourists 
 ![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
+## Group - Tourists 
 ## Laura & Lizzy
 ### User Story
 **Age**: 57, 20  
@@ -115,9 +115,9 @@ They generally make plans last minute according to how they feel and decide what
 
 ---
 
-## Group - Family Specific
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
-
+## Group - Family Specific
+## Family Name
 ### User Story
 **Ages**:   
 **Occupations**:   
