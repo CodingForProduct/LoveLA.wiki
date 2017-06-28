@@ -34,6 +34,12 @@ Afterwards a group of us took the Metro down to the food court at [Santa Monica 
 
 We decided on React, Rails, and an external API. To be further determined by our project.
 
+### The Presentation next Sunday should include 
+1. Name of the team members
+2. Name of the app
+3. A persona that describes the problem your app is trying to solve
+4. Sketches, wireframes, or invision app of the main user flows of the app
+
 ### Goal for Monday
 - [x] Each come up with 3 ideas for the app
 
