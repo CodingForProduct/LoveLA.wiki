@@ -72,7 +72,7 @@ They generally make plans last minute according to how they feel and decide what
 
 ---
 
-## Group - Tourists 
+# Tourists 
 They want to see very specific things and go specific places. They probably have an itinerary and limited time. They don't know the area and need a guide. They have probably done some research but are open to making interesting discoveries.
 
 ![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
@@ -124,7 +124,7 @@ They want to see very specific things and go specific places. They probably have
 
 ---
 
-## Families
+# Families
 Families whether local or tourist have specific needs based on the fact that they have children. Their options are very different and the choices they make about where to go and what to see are often based on cost, time limits and interest from a childs perspective.
 ![](http://11735-presscdn-0-72.pagely.netdna-cdn.com/wp-content/uploads/2017/04/lopez_family.jpg)
 ## Family Name
