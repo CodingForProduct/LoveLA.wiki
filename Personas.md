@@ -78,9 +78,9 @@ They want to see very specific things and go specific places. They probably have
 ![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
 ## Laura & Lizzy
 ### User Story
-**Age**: 57, 20  
-**Occupation**: Vacationing Office Worker, Business Student at Georgia State University  
-**Status**: Single mom, single daughter  
+**Age**: 52, 20  
+**Occupation**: Librarian, Business Student at Georgia State University  
+**Status**: Single mom (divorced), single daughter  
 **Location**: Los Angeles  
 **Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)
 + Visiting L.A. from Atlanta  
@@ -99,13 +99,15 @@ They want to see very specific things and go specific places. They probably have
 + Avoid costly car rentals
 
 ### Metro Use
-
++ Laura drives to work
++ Lizzy takes public transportation (MARTA)
 
 ### User Influencers
 #### Internal 
 + Glorified image of LA from movies, tv, other media 
-+ They don't want the expense of renting a car
-+ They don't want to be a burden on their relatives
++ They are on a tight budget
++ They have limited time (one week)
++ They're uncomfortable with city traffic 
 
 #### External 
 + Lizzy is excited about sharing her travel experiences with her friends when she returns home.
@@ -116,8 +118,15 @@ They want to see very specific things and go specific places. They probably have
 + They want to have a unique and memorable experience  
 
 ### The Vacation Plan
++ They are staying at a modest AirBnB near downtown
++ They plan to visit at least one museum
++ They want to go to the beach
++ They want to see places of interest in Hollywood
++ They want to visit a shopping mall
++ They are interested in casual dining 
 
 ### Phone & Phone Skills
++ Both have smart phones 
 
 ### Computer, Internet Use
 
