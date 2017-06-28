@@ -66,53 +66,51 @@ https://github.com/CodingForProduct/venjen/wiki/Personas
 + LoveLA
 + Metro Adventure
 + SightSee
-+ Metro Traveler
-+ TransitTourist 
-+ Attractions
-+ Vacation
-+ Metro in Motion
-+ Passage
-+ Passenger
-+ Visitor
-+ Voyager
-+ Trip
-+ Excursion
-+ Rover
-+ Trek
-+ Guest
-+ Wanderer
-+ Cosmopolitan
-+ Fare
-+ Mission Metro
-+ Metro Patrol
-+ Roam
-+ Traveler
-+ Voyager
-+ Ecotourist
-+ Mover
-+ Sojourn
-+ Tour
-+ Visit
-+ Trailblaze
-+ Guide
-+ Introduce
-+ Launch
-+ Colonize
-+ Discover
-+ Explore
-+ Contributor
-+ Path-Finder
-+ Pave the way
-+ Streamline
-+ Modern Metro
-+ Facilitate
-+ Efficient
-+ Options
-+ Hit the high spots
-+ Selection
-+ Advantage
-+ 
-+ 
+Metro Traveler | 
+TransitTourist  | 
+Attractions | 
+Vacation | 
+Metro in Motion | 
+Passage | 
+Passenger | 
+Visitor | 
+Voyager | 
+Trip | 
+Excursion | 
+Rover | 
+Trek | 
+Guest | 
+Wanderer | 
+Cosmopolitan | 
+Fare | 
+Mission Metro | 
+Metro Patrol | 
+Roam | 
+Traveler | 
+Voyager | 
+Ecotourist | 
+Mover | 
+Sojourn | 
+Tour | 
+Visit | 
+Trailblaze | 
+Guide | 
+Introduce | 
+Launch | 
+Colonize | 
+Discover | 
+Explore | 
+Contributor | 
+Path-Finder | 
+Pave the way | 
+Streamline | 
+Modern Metro | 
+Facilitate | 
+Efficient | 
+Options | 
+Hit the high spots | 
+Selection | 
+Advantage | 
 
 
 Be a Tourist or be a Guest in you home town
