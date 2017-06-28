@@ -114,8 +114,9 @@ They want to see very specific things and go specific places. They probably have
 + Laura has several colleagues at work who travel and they encouraged her to make the trip.
 
 ### User Goals
-+ They want to experience as much of the city as possible without wasting time in traffic 
-+ They want to have a unique and memorable experience  
++ As Laura and Lizzy, we want to see a variety of activities of interest that are accessible through LA Metro 
++ As Laura and Lizzy, we want to see the nearest LA Metro stops and schedules  
++ As Laura and Lizzy, we want to plan a unique and memorable experience  
 
 ### The Vacation Plan
 + They are staying at a modest AirBnB near downtown
