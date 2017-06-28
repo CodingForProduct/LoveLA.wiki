@@ -149,8 +149,8 @@ Families whether local or tourist have specific needs based on the fact that the
 ## The Amayas
 ### User Story
 **Ages**:   34, 32, 7, 5
-**Occupations**:  John-Appliance Repair Technician, Norma-Bank Teller 
-**Status**:   Married with children
+**Occupations**:  Alex-Appliance Repair Technician, Norma-Bank Teller 
+**Status**:   Married with children 
 **Location**: Los Angeles  
 **Quote**: "" (A quote that sums up what matters most to the persona as it relates to your site)  
 + Native to Los Angeles
@@ -159,24 +159,29 @@ Families whether local or tourist have specific needs based on the fact that the
 + They like participating in play dates with their neighbors who also have kids 
 + They enjoy parks, sporting events, amusement parks and community activities as family outings
 
+### Metro Use 
++ For work Alex drives a truck supplied by his employer 
++ Norma drives her car to work every day 
++ Alex relied on Metro to get around before he got his current job 
++ Norma has used Metro in the past when her car was in the shop 
++ Both are open to using Metro for recreational purposes 
+
 ### User Motivations
 + They like spending time together 
 + They don't like the hassle of driving 
 + They don't want to have to pay for parking 
-+ They want to teach their daughters how to use public transportation
++ They want to teach their daughters how to use public transportation safely 
 
 ### User Influencers
 #### Internal: 
-+ 
-+   
-+ 
-+ 
++ Traveling together as a family can be fun 
++ Using Metro is an inexpensive option 
++ Using Metro together is an opportunity to bond with our kids 
 
 #### External: 
-+ 
-+   
-+ 
-+ 
++ Their neighbors, who also have kids, have shared their positive experiences using Metro
++ Their daughters have yet to experience much of what the city has to offer 
++ LA Traffic makes moving around the city practically impossible  
 
 ### User Goals
 + 
