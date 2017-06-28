@@ -75,11 +75,11 @@ Internal:
 + glorified image of LA from movies, tv, other media 
 
 External: 
-+ peers: co-workers, fellow studuents
++ peers: co-workers, fellow students
 
 ### User Goals
-Experience as much of the city as possible without wasting time in traffic
-Have a memorable experience  
++ Experience as much of the city as possible without wasting time in traffic 
++ Have a memorable experience  
 
 
 ---
