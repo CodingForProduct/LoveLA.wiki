@@ -75,7 +75,7 @@ They generally make plans last minute according to how they feel and decide what
 # Tourists 
 They want to see very specific things and go specific places. They probably have an itinerary and limited time. They don't know the area and need a guide. They have probably done some research but are open to making interesting discoveries.
 
-![](http://www.ebony.com/wp-content/uploads/2016/07/Truths_from_a_black_mother_original_56735-480x300.jpg)
+![](http://atlantablackstar.com/wp-content/uploads/2013/05/mother-daughter-fight1-290x300.jpg) 
 ## Laura & Lizzy
 ### User Story
 **Age**: 52, 20  
