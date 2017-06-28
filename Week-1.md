@@ -75,13 +75,19 @@ https://github.com/CodingForProduct/venjen/wiki/Personas
 #### Inspirational Words
 Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rover | Trek | Guest | Wanderer | Cosmopolitan | Fare | Roam | Traveler | Voyager | Ecotourist | Mover | Sojourn | Tour | Visit | Trailblaze | Guide | Introduce | Launch | Colonize | Discover | Explore | Contributor | Path-Finder | Pave the way | Streamline | Modern Metro | Facilitate | Efficient | Options | Hit the high spots | Selection | Advantage
 
-Be a Tourist in you home town  
-Get to know your town  
-Be a Pioneer  
-Discover LA  
++ Be a Tourist in you home town  
++ Get to know your town  
++ Be a Pioneer  
++ Discover LA  
 
 ###  Visual Inspiration
-https://1q.com/
++ https://1q.com/
++ http://www.blackplaques.com/
++ https://itunes.apple.com/us/app/street-art-london-geo-street/id471746725?ls=1&mt=8
++ 
++ 
+
+
 
 ---
 
