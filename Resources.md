@@ -31,8 +31,8 @@
 + https://www.discoverlosangeles.com/user/470917
 
 ### LA Metro Links
-+ (Article about dropping ridership:) [http://www.latimes.com/local/lanow/la-me-ln-bus-ridership-
-study-20170518-story.html] 
++ Article about dropping ridership: 
+++ [http://www.latimes.com/local/lanow/la-me-ln-bus-ridership-study-20170518-story.html] 
 + [Metro’s site:] (https://www.metro.net) 
 + [Metro’s resources for developers:] (http://developer.metro.net) 
 + [Metro’s twitter:] (https://twitter.com/MetroLosAngeles) 
