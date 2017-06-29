@@ -73,9 +73,12 @@ https://github.com/CodingForProduct/venjen/wiki/Personas
 https://github.com/CodingForProduct/venjen/wiki/Vision
 
 ### [Name Options](https://github.com/CodingForProduct/venjen/issues/8)
+#### LoveLA
+**Fall in Love with Los Angeles**  
+
 + LoveLA
 + Metro Adventure
-+ SightSee
++ Site See
 + Metro Traveler
 + Transit Tourist
 + Mission Metro
@@ -90,6 +93,7 @@ Platform | Stop | Station | Attractions | Vacation | Passage | Passenger | Visit
 + Get to know your town  
 + Be a Pioneer  
 + Discover LA  
++ Fall in Love with Los Angeles 
 
 ### Visual Inspiration
 + https://1q.com/
