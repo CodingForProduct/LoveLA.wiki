@@ -31,12 +31,12 @@
 + https://www.discoverlosangeles.com/user/470917
 
 ### LA Metro Links
-+ article about dropping ridership: http://www.latimes.com/local/lanow/la-me-ln-bus-ridership-
-study-20170518-story.html 
-+ Metro’s site: https://www.metro.net 
-+ Metro’s resources for developers: http://developer.metro.net 
-+ Metro’s twitter: https://twitter.com/MetroLosAngeles 
-+ Metro’s blog: http://thesource.metro.net 
-+ 2015 Metro survey: http://thesource.metro.net/2015/08/05/results-of-metros-latest-customer-
-survey/ 
-+ various Metro reports: https://www.metro.net/news/research/ (data center)
++ [Article about dropping ridership:] (http://www.latimes.com/local/lanow/la-me-ln-bus-ridership-
+study-20170518-story.html) 
++ [Metro’s site:] (https://www.metro.net) 
++ [Metro’s resources for developers:] (http://developer.metro.net) 
++ [Metro’s twitter:] (https://twitter.com/MetroLosAngeles) 
++ [Metro’s blog:] (http://thesource.metro.net) 
++ [2015 Metro survey:] (http://thesource.metro.net/2015/08/05/results-of-metros-latest-customer-
+survey/) 
++ (Various Metro reports: (data center)) [https://www.metro.net/news/research/]
