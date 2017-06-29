@@ -83,7 +83,7 @@ https://github.com/CodingForProduct/venjen/wiki/Vision
 + Metro in Motion
 
 #### Inspirational Words
-Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rover | Trek | Guest | Wanderer | Cosmopolitan | Fare | Roam | Traveler | Voyager | Ecotourist | Mover | Sojourn | Tour | Visit | Trailblaze | Guide | Introduce | Launch | Colonize | Discover | Explore | Contributor | Path-Finder | Pave the way | Streamline | Modern Metro | Facilitate | Efficient | Options | Hit the high spots | Selection | Advantage
+Platform | Stop | Station | Attractions | Vacation | Passage | Passenger | Visitor | Trip | Excursion | Rover | Trek | Guest | Wanderer | Cosmopolitan | Fare | Roam | Traveler | Voyager | Ecotourist | Mover | Sojourn | Tour | Visit | Trailblaze | Guide | Introduce | Launch | Colonize | Discover | Explore | Contributor | Path-Finder | Pave the way | Streamline | Modern Metro | Facilitate | Efficient | Options | Hit the high spots | Selection | Advantage
 
 #### Tag Lines
 + Be a Tourist in you home town  
