@@ -1,7 +1,14 @@
 # LoveLA &#10084;
-## Team VenJen-Engine
-### Team Members - Venetya Evans  | Jen Diamond
-## Persona & Vision
+## Team VenJen-Engine - Venetya Evans  | Jen Diamond
+## Vision
 https://github.com/CodingForProduct/LoveLA/wiki/Personas
+
+**LoveLA** is an app that facilitates the discovery and exploration of Los Angeles by the patrons of the Metro. 
+
+The app will display the local attractions of the city at any given Metro stop.  
+This will give locals and tourists a streamlined path to discovery.
+
+## Persona
+We identified three groups of Users. Locals, Tourists and Families. We discovered that the needs of Locals and Tourists only differ by whether or not they are travelling with children.
 
 ## Sketches, wireframes, or invision app of the main user flows of the app
