@@ -131,24 +131,26 @@ https://github.com/CodingForProduct/venjen/projects/1
 
 - [X] Wireframe drawings - Jen
 ![](file:///home/jendiamond/Desktop/wireframe-sketch.png)
-- [ ] GitHub Project is set up https://github.com/CodingForProduct/LoveLA/projects/1
+- [X] GitHub Project is set up https://github.com/CodingForProduct/LoveLA/projects/1
 - [X] Finished Personas
 - [X] Sketch/Invision Tutorial - Venetya
 - [X] Update Wiki - Jen
+
 - [X] 7pm Stand up
-- [ ] Finished the Vision for the App 
-- [ ] Finalized the name & Tag Line 
-### LoveLA
-#### Fall in Love with Los Angeles
-- [ ] Changed the name of our Github repo
-- [ ] Set up a Heroku Repo - https://lovela.herokuapp.com/
+- [X] Finished the Vision for the App 
+- [X] Finalized the name & Tag Line - LoveLA -Fall in Love with Los Angeles
+- [X] Found photo for the app - Ven
+
+- [X] Changed the name of our Github repo
+- [X] Set up a Heroku Repo - https://lovela.herokuapp.com/
+- [X] Update Wiki - Jen
 
 ---
 
 ## THURSDAY, June 29, 2017
-- [ ] Ven - Compose an email to ask permission to use the research from the LAist and the Board of Tourism to create an Open Data set
+- [ ] Ven - Compose an email to ask permission to use the research from the [LAist](http://laist.com/2013/07/26/metro_adventures_what_to_do_on_the_red_line.php) and the [Board of Tourism](http://www.discoverlosangeles.com/tourism) to create an Open Data set on LA OPEN DATA
 - [ ] Ven - Check into getting permission to use that photo from Getty Images or find other photo on Creative Commons
-- [ ] Ven - Find out how to create an open data set on [LA OPEN DATA]()
+- [ ] Ven - Find out how to create an open data set on [LA OPEN DATA](https://data.lacity.org/)
 - [ ] Jen - Update the Wiki
 - [ ] Jen - Update the README
 - [ ] Jen - Create the wireframes in Illustrator
