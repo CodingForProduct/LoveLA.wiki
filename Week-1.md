@@ -129,26 +129,47 @@ I looked through all 403 data sets in LOS ANGELES OPEN DATA and these were the o
 https://www.google.com/search?client=ubuntu&channel=fs&q=github+projects&ie=utf-8&oe=utf-8
 https://github.com/CodingForProduct/venjen/projects/1
 
+- [X] Wireframe drawings - Jen
+![](file:///home/jendiamond/Desktop/wireframe-sketch.png)
+- [ ] GitHub Project is set up https://github.com/CodingForProduct/LoveLA/projects/1
+- [X] Finished Personas
+- [X] Sketch/Invision Tutorial - Venetya
+- [X] Update Wiki - Jen
+- [X] 7pm Stand up
+
+Set up a Heroku Repo
+- [ ] Persona for the User 
+- [ ] Name Options
+
 ---
 
 ## THURSDAY, June 29, 2017
+- [X] 6pm Stand up
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
 
-
-### Data Sets
-https://data.lacity.org/profile/jendiamond/rt44-ey7h
 
 
 ---
 
 ## FRIDAY, June 30, 2017
 
-
+### DAY OFF
 
 ---
 
 ## SATURDAY, July 1, 2017
 
+### Meet 2pm-6pm
+The Village - Woodland Hills - 
+[Peet's Coffee & Tea](https://www.yelp.com/biz/peets-coffee-and-tea-woodland-hills?uid=Tu0o_NmUFN36tNIi6yRGqQ&utm_source=ishare) | 6250 Topanga Canyon Blvd. Woodland Hills, CA 91367 | [MAP](https://goo.gl/maps/yE2W7JnGtWu)
 
+
+- [ ] Work together on transferring the wireframes to Sketch and Invision.
 
 ---
 
+### Data Sets
+https://data.lacity.org/profile/jendiamond/rt44-ey7h
