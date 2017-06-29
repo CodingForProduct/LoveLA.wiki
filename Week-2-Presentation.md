@@ -1,4 +1,4 @@
-## LoveLA &#10084;
+# LoveLA &#10084;
 ## Team VenJen-Engine
 ### Team Members - Venetya Evans  | Jen Diamond
 ## Persona & Vision
