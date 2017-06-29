@@ -160,7 +160,7 @@ https://github.com/CodingForProduct/venjen/projects/1
 
 - [ ] 6pm Stand up
 - [ ] Create an Outline for the Presentation so it Flows
-- [ ] Discuss getting our Dev Environments set up
+- [ ] Discuss getting our Dev Environments set up http://www.akitaonrails.com/2017/06/28/rails-5-1-heroku-deployment-checklist-for-heroku?utm_source=rubyweekly&utm_medium=email
 - [ ] Discuss Article - [Seven Reasons Why a Rails5 Redux-React and React Native stack is fantastic for new startups](https://www.startuprocket.com/articles/seven-reasons-why-a-rails-5-redux-react-and-react-native-stack-is-fantastic-for-new-startups)
 
 
