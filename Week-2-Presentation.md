@@ -11,4 +11,5 @@ This will give locals and tourists a streamlined path to discovery.
 ## [Persona](https://github.com/CodingForProduct/LoveLA/wiki/Personas)
 We identified three groups of Users. Locals, Tourists and Families. We discovered that the needs of Locals and Tourists only differ by whether or not they are travelling with children.
 
-## Sketches, wireframes, or invision app of the main user flows of the app
+## Wireframes
+Flow of the app.
