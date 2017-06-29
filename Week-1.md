@@ -136,20 +136,30 @@ https://github.com/CodingForProduct/venjen/projects/1
 - [X] Sketch/Invision Tutorial - Venetya
 - [X] Update Wiki - Jen
 - [X] 7pm Stand up
-
-Set up a Heroku Repo
-- [ ] Persona for the User 
-- [ ] Name Options
+- [ ] Finished the Vision for the App 
+- [ ] Finalized the name & Tag Line 
+### LoveLA
+#### Fall in Love with Los Angeles
+- [ ] Changed the name of our Github repo
+- [ ] Set up a Heroku Repo - https://lovela.herokuapp.com/
 
 ---
 
 ## THURSDAY, June 29, 2017
-- [X] 6pm Stand up
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Ven - Compose an email to ask permission to use the research from the LAist and the Board of Tourism to create an Open Data set
+- [ ] Ven - Check into getting permission to use that photo from Getty Images or find other photo on Creative Commons
+- [ ] Ven - Find out how to create an open data set on [LA OPEN DATA]()
+- [ ] Jen - Update the Wiki
+- [ ] Jen - Update the README
+- [ ] Jen - Create the wireframes in Illustrator
+- [ ] Jen - Add these tasks as Github Issues 
+- [ ] Jen - Read article - [Seven Reasons Why a Rails5 Redux-React and React Native stack is fantastic for new startups](https://www.startuprocket.com/articles/seven-reasons-why-a-rails-5-redux-react-and-react-native-stack-is-fantastic-for-new-startups)
+- [ ] Jen - LoveLA Logo
 
+- [ ] 6pm Stand up
+- [ ] Create an Outline for the Presentation so it Flows
+- [ ] Discuss getting our Dev Environments set up
+- [ ] Discuss Article - [Seven Reasons Why a Rails5 Redux-React and React Native stack is fantastic for new startups](https://www.startuprocket.com/articles/seven-reasons-why-a-rails-5-redux-react-and-react-native-stack-is-fantastic-for-new-startups)
 
 
 ---
@@ -166,10 +176,13 @@ Set up a Heroku Repo
 The Village - Woodland Hills - 
 [Peet's Coffee & Tea](https://www.yelp.com/biz/peets-coffee-and-tea-woodland-hills?uid=Tu0o_NmUFN36tNIi6yRGqQ&utm_source=ishare) | 6250 Topanga Canyon Blvd. Woodland Hills, CA 91367 | [MAP](https://goo.gl/maps/yE2W7JnGtWu)
 
-
 - [ ] Work together on transferring the wireframes to Sketch and Invision.
+- [ ] TEST Wireframes
 
 ---
+
+### Start transferring the lists of stuff to do for the Gold, Red and Expo Lines
+Figure out the fields
 
 ### Data Sets
 https://data.lacity.org/profile/jendiamond/rt44-ey7h
