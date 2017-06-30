@@ -12,5 +12,5 @@ This will give locals and tourists a streamlined path to discovery.
 We identified three groups of Users. Locals, Tourists and Families. We discovered that the needs of Locals and Tourists only differ by whether or not they are travelling with children.
 
 ## Wireframes
-Flow of the app.
+Flow of the app.  
 https://github.com/CodingForProduct/LoveLA/issues/2
