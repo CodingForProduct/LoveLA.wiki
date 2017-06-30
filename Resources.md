@@ -12,10 +12,6 @@
 + https://www.timeout.com/los-angeles/things-to-do/los-angeles-metro-guide
 + http://laist.com/2013/07/26/metro_adventures_what_to_do_on_the_red_line.php
 + http://laist.com/2013/07/12/metro_adventures_what_to_do_on_the_gold_line.php
-
-### Datasets
-+ https://performance-lacity.data.socrata.com/Government/Community-Garden-Locations-in-the-City-of-Los-Ange/5c7p-j4qf
-+ https://performance-lacity.data.socrata.com/Government/Farmers-Market-Locations-in-City-of-Los-Angeles/2jee-ck6s
 + http://www.discoverlosangeles.com/blog/los-angeles-public-transit
 + http://www.discoverlosangeles.com/explore
 + http://www.discoverlosangeles.com/blog/go-metro-and-go-everywhere-la
@@ -29,6 +25,10 @@
 + http://www.discoverlosangeles.com/blog/dining-metro
 + http://www.discoverlosangeles.com/tourism
 + https://www.discoverlosangeles.com/user/470917
+
+### Datasets
++ https://performance-lacity.data.socrata.com/Government/Community-Garden-Locations-in-the-City-of-Los-Ange/5c7p-j4qf
++ https://performance-lacity.data.socrata.com/Government/Farmers-Market-Locations-in-City-of-Los-Angeles/2jee-ck6s
 
 ### LA Metro Links
 + http://www.latimes.com/local/lanow/la-me-ln-bus-ridership-study-20170518-story.html 
