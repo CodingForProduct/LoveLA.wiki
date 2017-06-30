@@ -13,3 +13,4 @@ We identified three groups of Users. Locals, Tourists and Families. We discovere
 
 ## Wireframes
 Flow of the app.
+https://github.com/CodingForProduct/LoveLA/issues/2
