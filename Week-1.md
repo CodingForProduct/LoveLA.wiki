@@ -151,15 +151,15 @@ https://github.com/CodingForProduct/venjen/projects/1
 - [ ] Ven - Compose an email to ask permission to use the research from the [LAist](http://laist.com/2013/07/26/metro_adventures_what_to_do_on_the_red_line.php) and the [Board of Tourism](http://www.discoverlosangeles.com/tourism) to create an Open Data set on LA OPEN DATA
 - [ ] Ven - Check into getting permission to use that photo from Getty Images or find other photo on Creative Commons
 - [ ] Ven - Find out how to create an open data set on [LA OPEN DATA](https://data.lacity.org/)
-- [ ] Jen - Update the Wiki
+- [X] Jen - Update the Wiki
 - [ ] Jen - Update the README
-- [ ] Jen - Create the wireframes in Illustrator
-- [ ] Jen - Add these tasks as Github Issues 
+- [X] Jen - Create the wireframes in Illustrator https://github.com/CodingForProduct/LoveLA/issues/2
+- [X] Jen - Add these tasks as Github Issues 
 - [ ] Jen - Read article - [Seven Reasons Why a Rails5 Redux-React and React Native stack is fantastic for new startups](https://www.startuprocket.com/articles/seven-reasons-why-a-rails-5-redux-react-and-react-native-stack-is-fantastic-for-new-startups)
-- [ ] Jen - LoveLA Logo
+- [X] Jen - LoveLA Logo
 
 - [ ] 6pm Stand up
-- [ ] Create an Outline for the Presentation so it Flows
+- [O] Create an Outline for the Presentation so it Flows https://github.com/CodingForProduct/LoveLA/wiki/Week-2-Presentation
 - [ ] Discuss getting our Dev Environments set up http://www.akitaonrails.com/2017/06/28/rails-5-1-heroku-deployment-checklist-for-heroku?utm_source=rubyweekly&utm_medium=email
 - [ ] Discuss Article - [Seven Reasons Why a Rails5 Redux-React and React Native stack is fantastic for new startups](https://www.startuprocket.com/articles/seven-reasons-why-a-rails-5-redux-react-and-react-native-stack-is-fantastic-for-new-startups)
 
