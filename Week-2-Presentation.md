@@ -8,13 +8,12 @@ The app will display the local attractions of the city at any given Metro stop.
 This will give locals and tourists a streamlined path to discovery.
 
 ## [Wireframes](https://github.com/CodingForProduct/LoveLA/issues/2)
-Flow of the app  
-![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/1_lovela_wireframes.jpg) 
-![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/2_lovela_wireframes.jpg) 
-![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/3_lovela_wireframes.jpg) 
-![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/4_lovela_wireframes.jpg) 
-![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/5_lovela_wireframes.jpg) 
-![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/6_lovela_wireframes.jpg)  
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/1_lovela_wireframes.jpg)
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/2_lovela_wireframes.jpg)
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/3_lovela_wireframes.jpg)
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/4_lovela_wireframes.jpg)
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/5_lovela_wireframes.jpg)
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/6_lovela_wireframes.jpg)
 
 ## [Personas](https://github.com/CodingForProduct/LoveLA/wiki/Personas)
 We identified three groups of Users. Locals, Tourists and Families. We discovered that the needs of Locals and Tourists only differ by whether or not they are travelling with children.
