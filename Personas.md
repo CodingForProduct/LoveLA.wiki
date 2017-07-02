@@ -1,5 +1,7 @@
 ## [Locals](https://github.com/CodingForProduct/venjen/wiki/Personas#locals) - [Tourists](https://github.com/CodingForProduct/venjen/wiki/Personas#tourists) - [Families](https://github.com/CodingForProduct/venjen/wiki/Personas#families)
 
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/vendiagram.png)
+
 ---
 
 We identified three groups of Users. Locals, Tourists and Families. We discovered that the needs of Locals and Tourists are similar when they are travelling with children.
