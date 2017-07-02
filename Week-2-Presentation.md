@@ -8,9 +8,7 @@ The app will display the local attractions of the city at any given Metro stop.
 This will give locals and tourists a streamlined path to discovery.
 
 ## [Wireframes](https://github.com/CodingForProduct/LoveLA/issues/2)
-![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/1_lovela_wireframes.jpg)
-
-![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/2-lovela_wireframes.jpg)
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/1_lovela_wireframes.jpg) ![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/2-lovela_wireframes.jpg)
 
 ![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/3-lovela_wireframes.jpg)
 
