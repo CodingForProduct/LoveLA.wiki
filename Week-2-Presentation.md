@@ -20,3 +20,5 @@ This will give locals and tourists a streamlined path to discovery.
 
 ## [Personas](https://github.com/CodingForProduct/LoveLA/wiki/Personas)
 We identified three groups of Users. Locals, Tourists and Families. We discovered that the needs of Locals and Tourists only differ by whether or not they are travelling with children.
+
+![](https://github.com/CodingForProduct/LoveLA/blob/master/wireframes/vendiagram.png)
