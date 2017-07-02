@@ -152,17 +152,16 @@ https://github.com/CodingForProduct/venjen/projects/1
 - [ ] Ven - Check into getting permission to use that photo from Getty Images or find other photo on Creative Commons
 - [ ] Ven - Find out how to create an open data set on [LA OPEN DATA](https://data.lacity.org/)
 - [X] Jen - Update the Wiki
-- [ ] Jen - Update the README
+- [X] Jen - Update the README
 - [X] Jen - Create the wireframes in Illustrator https://github.com/CodingForProduct/LoveLA/issues/2
 - [X] Jen - Add these tasks as Github Issues 
-- [ ] Jen - Read article - [Seven Reasons Why a Rails5 Redux-React and React Native stack is fantastic for new startups](https://www.startuprocket.com/articles/seven-reasons-why-a-rails-5-redux-react-and-react-native-stack-is-fantastic-for-new-startups)
 - [X] Jen - LoveLA Logo
 
-- [ ] 6pm Stand up
-- [O] Create an Outline for the Presentation so it Flows https://github.com/CodingForProduct/LoveLA/wiki/Week-2-Presentation
+- [X] 6pm Stand up
+- [X] Create an Outline for the Presentation so it Flows https://github.com/CodingForProduct/LoveLA/wiki/Week-2-Presentation
 - [ ] Discuss getting our Dev Environments set up http://www.akitaonrails.com/2017/06/28/rails-5-1-heroku-deployment-checklist-for-heroku?utm_source=rubyweekly&utm_medium=email
 - [ ] Discuss Article - [Seven Reasons Why a Rails5 Redux-React and React Native stack is fantastic for new startups](https://www.startuprocket.com/articles/seven-reasons-why-a-rails-5-redux-react-and-react-native-stack-is-fantastic-for-new-startups)
-
+- [ ] Jen - Read article - [Seven Reasons Why a Rails5 Redux-React and React Native stack is fantastic for new startups](https://www.startuprocket.com/articles/seven-reasons-why-a-rails-5-redux-react-and-react-native-stack-is-fantastic-for-new-startups)
 
 ---
 
@@ -178,8 +177,14 @@ https://github.com/CodingForProduct/venjen/projects/1
 The Village - Woodland Hills - 
 [Peet's Coffee & Tea](https://www.yelp.com/biz/peets-coffee-and-tea-woodland-hills?uid=Tu0o_NmUFN36tNIi6yRGqQ&utm_source=ishare) | 6250 Topanga Canyon Blvd. Woodland Hills, CA 91367 | [MAP](https://goo.gl/maps/yE2W7JnGtWu)
 
-- [ ] Work together on transferring the wireframes to Sketch and Invision.
+- [X] Work together on transferring the wireframes to Sketch and Invision.
+We worked for 4 hours on this and manged to re-create most of the Illustator wireframes in Sketch.  
+We didn't get to the Invision but discussed the flow of the app.
 - [ ] TEST Wireframes
+We also went through the flow of our presentation.
+
+Venetya found some great data we can use:
+
 
 ---
 
