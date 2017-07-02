@@ -1,1 +1,1 @@
-### LoveLA - VenJen-Engine - 2017
+### LoveLA - VenJen-Engine - 2017 - Venetya Evans & Jen Diamond
