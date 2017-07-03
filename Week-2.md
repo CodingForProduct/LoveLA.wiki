@@ -47,7 +47,7 @@ I was able to resolve the problem using
 
 `brew update; brew install postgresql`
 
-from the command line. Brew reported that I postgresql was already installed, it just wasn't linked. To create the symlink I had to enter this at the command line:
+from the command line. Brew reported that postgresql was already installed, it just wasn't linked. To create the symlinks I had to enter this at the command line:
 
 `brew link --overwrite postgresql`
 
