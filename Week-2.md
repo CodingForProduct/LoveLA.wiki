@@ -43,6 +43,16 @@ Attempted creation of scaffolding using
 
 The pg gem failed to install. Researching solution.
 
+I was able to resolve the problem using
+
+`brew update; brew install postgresql`
+
+from the command line. Brew reported that I postgresql was already installed, it just wasn't linked. To create the symlink I had to enter this at the command line:
+
+`brew link --overwrite postgresql`
+
+Once the symlinks were successfully created I was able to install the gem.
+
 ---
 
 ## TUESDAY, July 4, 2017
