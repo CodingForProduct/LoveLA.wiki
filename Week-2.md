@@ -37,9 +37,11 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 ---
 
 ## MONDAY, July 3, 2017
-Created scaffolding using 
+Attempted creation of scaffolding using 
 
 `rails new LoveLA -d postgresql `
+
+The pg gem failed to install. Researching solution.
 
 ---
 
