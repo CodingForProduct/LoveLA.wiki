@@ -37,7 +37,11 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 ---
 
 ## MONDAY, July 3, 2017
+ + created scaffolding using 
+``
+rails new LoveLA -d postgresql 
 
+``
 
 
 ---
