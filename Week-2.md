@@ -57,17 +57,15 @@ Once the symlinks were successfully created I was able to install the gem.
 I launched PGAdmin and added a new role (lovela) and a new database (lovela).
 The next step was to modify the database.yml file in the Rails project with the appropriate login info under the 'development' area.
 
-`
-development: 
-  <<: *default 
-  adapter: postgresql 
-  encoding: unicode 
-  database: lovela 
-  pool: 
-  username: lovela 
-  password: lovela 
+`development: `
+  `<<: *default `
+  `adapter: postgresql `
+  `encoding: unicode `
+  `database: lovela `
+  `pool: `
+  `username: lovela `
+  `password: lovela `
 
-` 
 With these details completed, the web server can now be launched on my local machine.
 
 ---
