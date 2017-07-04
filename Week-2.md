@@ -104,6 +104,9 @@ https://www.pivotaltracker.com/projects/2071807/memberships
 7pm standup
 Open Street Map has a public query point, which means you can get raw data for overlaying upon Google Maps!  Ex: map of pharmacies in LA, click Data to get data: http://overpass-turbo.eu/s/qbe
 
+
+http://leafletjs.com
+
 ---
 
 ## THURSDAY, July 6, 2017
