@@ -93,7 +93,7 @@ https://www.pivotaltracker.com/projects/2071807/memberships
 
 ---
 
-## TUESDAY, July 4, 2017srt
+## TUESDAY, July 4, 2017
 I got as far as `foreman start -f Procfile.dev` in the React-on-Rails tutorial  
 https://shakacode.gitbooks.io/react-on-rails/content/docs/tutorial.html  
 https://github.com/shakacode/react_on_rails  
