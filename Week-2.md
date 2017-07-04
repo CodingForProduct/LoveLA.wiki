@@ -8,18 +8,7 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 ---
 
 ## SUNDAY, July 2, 2017
-
----
-
-### Our Tech stack
-### Sketches/wireframes for the project
-### User test the sketches/wireframes
-### Tasks in the backlog
-### README
-
----
-
-## Lectures
+### Lectures
 
 1. Tips for searching for answers and debugging
 1. Frontend
@@ -28,6 +17,26 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 1. Backend
     + Frameworks and libraries
     + Intro to databases
+1. Slides
+
+---
+
+### To be done by today
+- [X] Our Tech stack
+- [X] Sketches/wireframes for the project
+- [X] User test the sketches/wireframes
+- [X] Tasks in the backlog
+- [X] README
+
+### Our Goals for the week are
++ Get our Dev environments set up
++ Experiment with the gtfs files
++ Experiment with the Yelp API
++ Experiment with the Google API
++ Add the React on Rails Gem
++ Set up User Stories in the Tracker
+
+---
 
 ### Goals
 
@@ -68,17 +77,21 @@ The next step was to modify the database.yml file in the Rails project with the 
 
 With these details completed, the web server can now be launched on my local machine.
 
+### Set up our Pivotal Tracker for User Stories
+We experimented with Git Projects and found it a bit too new to use.  
+https://www.pivotaltracker.com/projects/2071807/memberships
+
 ---
 
-## TUESDAY, July 4, 2017
+## TUESDAY, July 4, 2017srt
 
-
+### Firework viewing.
 
 ---
 
 ## WEDNESDAY, July 5, 2017
 
-
+7pm standup
 
 ---
 
