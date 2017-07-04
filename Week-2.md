@@ -94,8 +94,12 @@ https://www.pivotaltracker.com/projects/2071807/memberships
 ---
 
 ## TUESDAY, July 4, 2017srt
+I got as far as `foreman start -f Procfile.dev` in the React-on-Rails tutorial  
+https://shakacode.gitbooks.io/react-on-rails/content/docs/tutorial.html  
+https://github.com/shakacode/react_on_rails  
+At which point I could not run the server. I think it has to do withmy Vagrant
 
-### Firework viewing.
+### Drinks, Food & Fireworks viewing
 
 ---
 
