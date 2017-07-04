@@ -44,6 +44,8 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 + Users test the app if needed
 + Use a project management tool if needed
 
+### Each team will present the work they have done this week
+
 ---
 
 ### Goals
