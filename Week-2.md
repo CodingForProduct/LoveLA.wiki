@@ -3,7 +3,7 @@
 # Week 2 - July 2 / 8
 SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 -------|--------|---------|-----------|----------|--------|----------
-[2](https://github.com/CodingForProduct/LoveLA/wiki/Week-2#sunday-july-2-2017) | [3](https://github.com/CodingForProduct/LoveLA/wiki/Week-2#monday-july-3-2017) | [4](https://github.com/jendiamond/venjen/wiki/Week-1#tuesday-july-4-2017) | [5](https://github.com/jendiamond/venjen/wiki/Week-1#wednesday-july-5-2017) | [6](https://github.com/jendiamond/venjen/wiki/Week-1#thursday-july-6-2017) | [7](https://github.com/jendiamond/venjen/wiki/Week-1#friday-july-7-2017) | [8](https://github.com/jendiamond/venjen/wiki/Week-1#saturday-july-8-2017)
+[2](https://github.com/CodingForProduct/LoveLA/wiki/Week-2#sunday-july-2-2017) | [3](https://github.com/CodingForProduct/LoveLA/wiki/Week-2#monday-july-3-2017) | [4](https://github.com/CodingForProduct/LoveLA/wiki/Week-2#tuesday-july-4-2017) | [5](https://github.com/jendiamond/venjen/wiki/Week-2#wednesday-july-5-2017) | [6](https://github.com/jendiamond/venjen/wiki/Week-2#thursday-july-6-2017) | [7](https://github.com/jendiamond/venjen/wiki/Week-2#friday-july-7-2017) | [8](https://github.com/jendiamond/venjen/wiki/Week-2#saturday-july-8-2017)
 
 ---
 
