@@ -35,6 +35,14 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 + Experiment with the Google API
 + Add the React on Rails Gem
 + Set up User Stories in the Tracker
++ Start coding
++ Continue learning language, git, frameworks
++ Pick a CSS framework if needed
++ Pick a database if needed
++ Pick plain SQL vs ORM if needed
++ Add hard coded-coded data or seed data if needed
++ Users test the app if needed
++ Use a project management tool if needed
 
 ---
 
