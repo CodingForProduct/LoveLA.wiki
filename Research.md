@@ -1,1 +1,1 @@
-[API Keys and Secrets]() 
+[API Keys and Secrets](https://github.com/CodingForProduct/LoveLA/wiki/API-Keys-and-Secrets)  
