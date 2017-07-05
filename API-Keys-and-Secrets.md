@@ -20,3 +20,8 @@ In any new session that you open (new terminal windows), the environment variabl
 To use your new environment variable inside of a Ruby program, you can use the ENV constant, which is a hash of all of the environment variables on the system. For instance, to access the environment variable set above inside a Ruby program, I would use:
 
 `ENV['MY_APP_CONSUMER_KEY']` 
+
+### Heroku Deployment
+When program is deployed on another computer, for instance via Heroku or Amazon Web Services, we will need to set the environment variables on Heroku or AWS as well since they need to exist wherever a copy of your app is running.
+
+_Source :http://blog.zfeldman.com/2014-04-07-Using-Environment-Variables-to-Safely-Store-API-Credentials/_
