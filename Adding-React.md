@@ -48,6 +48,8 @@ stable -> 8.1 (-> v8.1.3) (default)
 iojs -> N/A (default)
 ```
 
+---
+
 ### Install Ruby version 2.4.1
 #### $ `rvm install 2.4.1`
 
@@ -68,8 +70,12 @@ rvm rubies
 ```
 #### $ `rvm use 2.4.1`
 
+---
+
 ### Install Foreman
 #### $ `gem install foreman`
+
+---
 
 ### [Add the React on Rails Gem](https://rubygems.org/gems/react_on_rails)
 **`Gemfile`**
@@ -77,8 +83,18 @@ rvm rubies
 gem 'react_on_rails', '~> 8.0', '>= 8.0.3'
 ```
 
-Install all the libraries React-on-Rails needs
+---
+
+### Install all the libraries React-on-Rails needs
 #### $ `bundle && npm i`
+
+---
+
+### Make a commit or the next part won't work
+
+---
+
+### Run the s React-on-Rails generator
 #### $ `rails generate react_on_rails:install`
 ```
 Did not find spec/rails_helper.rb or spec/spec_helper.rb to add
@@ -104,16 +120,23 @@ What to do next:
   - Visit  and see your React On Rails app running!
 
 ```
+
+---
+
+### Bundle again and Run Yarn
 #### $ `bundle && yarn`
 
-### $ `foreman start -f Procfile.dev`
+---
 
-For my application I changed the IP in the Procfile  
+### Run the app locally
+#### $ `foreman start -f Procfile.dev`
+
+For my application I needed to change the IP in the Procfile to bind to a different IP address because I am using a Virtual Machine  
 `web: rails s -p 3000 -b 33.33.33.33`  
 https://bkamau.github.io/2016-04-01-Setting-up-vagrant-in-Ubuntu/
 
 Venetya, when you run it take out the binding.  
-I need this to run it on my Virtial Machine/  
+
 Change this:  
 **`Procfile`**
 ```
@@ -126,8 +149,11 @@ To this:
 web: rails s -p 3000 
 client: sh -c 'rm -rf public/webpack/development/* || true && cd client && bundle exec rake react_on_rails:locale && yarn run build:development'
 ```
-
+Mine:  
 http://33.33.33.33:3000/hello_world
+
+Yours:
+http:/localhost:3000/hello_world
 
 #### Deploying to Heroku
 
@@ -138,7 +164,18 @@ heroku buildpacks:set heroku/ruby
 heroku buildpacks:add --index 1 heroku/nodejs
 ```
 
-### Next, configure your app for Puma, per the instructions on Heroku.
+---
+
+### Check out your hello_world page
+**`app/views/hello_world/index.html.erb`**
+```
+<h1>Hello World</h1>
+<%= react_component("HelloWorld", props: @hello_world_props, prerender: false) %>
+```
+
+---
+
+### Next, configure your app for Puma, per the [instructions on Heroku](https://devcenter.heroku.com/articles/deploying-rails-applications-with-the-puma-web-server)
 **`Procfile`**
 ```
 web: bundle exec puma -C config/puma.rb
@@ -163,6 +200,7 @@ on_worker_boot do
 end
 ```
 
+---
 ---
 
 ### [React On Rails Tutorial Series, Part 3, Code Walkthrough](https://www.youtube.com/watch?v=McQ9UM-_ocQ)
