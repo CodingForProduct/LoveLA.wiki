@@ -17,11 +17,10 @@ http://developer.metro.net/introduction/tp-information-feed/overview/
 http://webservices.nextbus.com/service/publicXMLFeed?command=routeList&a=lametro
 6:43 PM
 
-------------
+---
 
-https://dev.to/rob__race/27-gems-i-use-in-almost-every-project
-
-[YARN](https://yarnpkg.com/en/) FAST, RELIABLE, AND SECURE DEPENDENCY MANAGEMENT  
+[YARN](https://yarnpkg.com/en/)   
+fast, reliable, and secure dependency management
 [Yarn Installation](https://yarnpkg.com/lang/en/docs/install/)  
 [Yarn Usage](https://yarnpkg.com/en/docs/usage)
 
@@ -45,7 +44,6 @@ React Ruby and Webpack on Rails
 
 [The Basics of RVM](https://rvm.io/rvm/basics)  
 $ `rvm use ruby-2.1.1`
-
 
 [RailsConf 2017: React on Rails by Jo Cranford](https://www.youtube.com/watch?v=GW9qgIYfzEI)
 Jest for unit test  
