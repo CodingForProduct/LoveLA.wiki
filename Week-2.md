@@ -108,6 +108,10 @@ At which point I could not run the server. I think it has to do withmy Vagrant
 
 ### Drinks, Food & Fireworks viewing
 
+Created routes for metro api http requests, one for a list of routes, another for a list of stops. Created templates for displaying list of routes. 
+
+Obtained credentials from Yelp and Google for getting location information and maps.
+
 ---
 
 ## WEDNESDAY, July 5, 2017
@@ -117,6 +121,8 @@ Open Street Map has a public query point, which means you can get raw data for o
 
 
 http://leafletjs.com
+
+Created models and migrations for route and stop info. The metro api was returning error 502 this morning, which indicates we will need to have a backup data source. 
 
 ---
 
