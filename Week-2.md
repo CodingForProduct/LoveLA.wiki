@@ -56,6 +56,7 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 ---
 
 ## MONDAY, July 3, 2017
+_**Venetya**_
 Attempted creation of scaffolding using 
 
 `rails new LoveLA -d postgresql `
@@ -94,6 +95,7 @@ The next step was to modify the database.yml file in the Rails project with the 
 
 With these details completed, the web server can now be launched on my local machine.
 
+_**Jen**_
 ### Set up our Pivotal Tracker for User Stories
 We experimented with Git Projects and found it a bit too new to use.  
 https://www.pivotaltracker.com/projects/2071807/memberships
@@ -101,6 +103,7 @@ https://www.pivotaltracker.com/projects/2071807/memberships
 ---
 
 ## TUESDAY, July 4, 2017
+_**Jen**_
 I got as far as `foreman start -f Procfile.dev` in the React-on-Rails tutorial  
 https://shakacode.gitbooks.io/react-on-rails/content/docs/tutorial.html  
 https://github.com/shakacode/react_on_rails  
@@ -108,6 +111,7 @@ At which point I could not run the server. I think it has to do withmy Vagrant
 
 ### Drinks, Food & Fireworks viewing
 
+_**Venetya**_
 Created routes for metro api http requests, one for a list of routes, another for a list of stops. Created templates for displaying list of routes. 
 
 Obtained credentials from Yelp and Google for getting location information and maps.
@@ -116,12 +120,14 @@ Obtained credentials from Yelp and Google for getting location information and m
 
 ## WEDNESDAY, July 5, 2017
 
+_**Jen**_
 7pm standup
 Open Street Map has a public query point, which means you can get raw data for overlaying upon Google Maps!  Ex: map of pharmacies in LA, click Data to get data: http://overpass-turbo.eu/s/qbe
 
 
 http://leafletjs.com
 
+_**Venetya**_
 Created models and migrations for route and stop info. The metro api was returning error 502 this morning, which indicates we will need to have a backup data source. 
 
 ---
