@@ -15,11 +15,16 @@ React Ruby and Webpack on Rails
 #### [The Basics of RVM](https://rvm.io/rvm/basics)
 ---
 
-## After researching the different wats one can add React to am app I decided on using the React-on Rails Gem
-### (React On Rails Tutorial Series, Part 1, History and Motivation](https://www.youtube.com/watch?v=F4oymbUHvoY)
-### [React On Rails Tutorial Series, Part 2, Basic Tutorial Walkthrough](https://www.youtube.com/watch?v=_bjScw60FBk&feature=youtu.be)
-### https://shakacode.gitbooks.io/react-on-rails/content/docs/tutorial.html
-## These are the steps I followed
+## After researching the different ways one can add React to an app I decided on using the React-on Rails Gem
+#### [React On Rails Tutorial Series, Part 1, History and Motivation](https://www.youtube.com/watch?v=F4oymbUHvoY)
+
+---
+
+#### [React On Rails Tutorial Series, Part 2, Basic Tutorial Walkthrough](https://www.youtube.com/watch?v=_bjScw60FBk&feature=youtu.be)
+#### https://shakacode.gitbooks.io/react-on-rails/content/docs/tutorial.html
+
+---
+
 ### Install Node
 #### `$ nvm install node`
 ```
@@ -72,7 +77,8 @@ rvm rubies
 gem 'react_on_rails', '~> 8.0', '>= 8.0.3'
 ```
 
-#### $ `bundle`
+Install all the libraries React-on-Rails needs
+#### $ `bundle && npm i`
 #### $ `rails generate react_on_rails:install`
 ```
 Did not find spec/rails_helper.rb or spec/spec_helper.rb to add
@@ -121,9 +127,45 @@ web: rails s -p 3000
 client: sh -c 'rm -rf public/webpack/development/* || true && cd client && bundle exec rake react_on_rails:locale && yarn run build:development'
 ```
 
+http://33.33.33.33:3000/hello_world
 
+#### Deploying to Heroku
 
+I skipped this part for now  
+#### Set heroku to use multiple buildpacks:+
+```
+heroku buildpacks:set heroku/ruby
+heroku buildpacks:add --index 1 heroku/nodejs
+```
 
+### Next, configure your app for Puma, per the instructions on Heroku.
+**`Procfile`**
+```
+web: bundle exec puma -C config/puma.rb
+```
+
+**`config/puma.rb`**
+```
+workers Integer(ENV['WEB_CONCURRENCY'] || 2)
+threads_count = Integer(ENV['RAILS_MAX_THREADS'] || 5)
+threads threads_count, threads_count
+
+preload_app!
+
+rackup      DefaultRackup
+port        ENV['PORT']     || 3000
+environment ENV['RACK_ENV'] || 'development'
+
+on_worker_boot do
+  # Worker specific setup for Rails 4.1+
+  # See: https://devcenter.heroku.com/articles/deploying-rails-applications-with-the-puma-web-server#on-worker-boot
+  ActiveRecord::Base.establish_connection
+end
+```
+
+---
+
+### [React On Rails Tutorial Series, Part 3, Code Walkthrough](https://www.youtube.com/watch?v=McQ9UM-_ocQ)
 
 
 
