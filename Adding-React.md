@@ -203,7 +203,7 @@ end
 ---
 ---
 
-### [React On Rails Tutorial Series, Part 3, Code Walkthrough](https://www.youtube.com/watch?v=McQ9UM-_ocQ)
+## [React On Rails Tutorial Series, Part 3, Code Walkthrough](https://www.youtube.com/watch?v=McQ9UM-_ocQ)
 
 
 
