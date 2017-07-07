@@ -226,8 +226,23 @@ end
 
 ## [React On Rails Tutorial Series, Part 3, Code Walkthrough](https://www.youtube.com/watch?v=McQ9UM-_ocQ)
 
-**``**
+#### Be sure everything is commited
+
+### $ `rails generate react_on_rails:install`
 ```
+       route  get 'hello_world', to: 'hello_world#index'
+      append  .gitignore
+       exist  client/app/bundles/HelloWorld/components
+       exist  client/app/bundles/HelloWorld/containers
+       exist  client/app/bundles/HelloWorld/startup
+   identical  app/controllers/hello_world_controller.rb
+   identical  config/webpacker_lite.yml
+   identical  client/.babelrc
+   identical  client/webpack.config.js
+   identical  client/REACT_ON_RAILS_CLIENT_README.md
+   identical  app/views/layouts/hello_world.html.erb
+   identical  config/initializers/react_on_rails.rb
+    conflict  Procfile.dev
 ```
 
 ### Add some stuff to ignore to the .gitignore
@@ -279,8 +294,9 @@ coverage
 ---
 
 ### 
-**``**
+**`config/initializers/react_on_rails.rb`**
 ```
+
 ```
 
 
