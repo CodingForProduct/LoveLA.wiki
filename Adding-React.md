@@ -7,28 +7,37 @@ So our app will be a React Ruby and Webpack on Rails app
 
 ---
 
-#### [YARN](https://yarnpkg.com/en/)   
-fast, reliable, and secure dependency management  
-[Yarn Installation](https://yarnpkg.com/lang/en/docs/install/)  
-[Yarn Usage](https://yarnpkg.com/en/docs/usage)
 
-#### [Webpack](https://webpack.js.org/concepts/)
-webpack is a module bundler for modern JavaScript applications. When webpack processes your application, it recursively builds a dependency graph that includes every module your application needs, then packages all of those modules into a small number of bundles - often only one - to be loaded by the browser.
-
-#### Foreman
-Foreman can help manage multiple processes that your Rails app depends upon when running in development. It also provides an export command to move them into production.  
-http://railscasts.com/episodes/281-foreman
-
-#### [The Basics of RVM](https://rvm.io/rvm/basics)
 
 ---
 
 ## [React On Rails Tutorial Series, Part 1, History and Motivation](https://www.youtube.com/watch?v=F4oymbUHvoY)
+This is a bit of history about the gem and why it was built.
 
 ---
 
 ## [React On Rails Tutorial Series, Part 2, Basic Tutorial Walkthrough](https://www.youtube.com/watch?v=_bjScw60FBk&feature=youtu.be)
 #### https://shakacode.gitbooks.io/react-on-rails/content/docs/tutorial.html
+
+---
+
+### Install YARN
+#### [YARN](https://yarnpkg.com/en/)   
+fast, reliable, and secure dependency management  
+[Yarn Installation](https://yarnpkg.com/lang/en/docs/install/)  
+[Yarn Usage](https://yarnpkg.com/en/docs/usage)
+
+---
+
+#### [Webpack](https://webpack.js.org/concepts/)
+webpack is a module bundler for modern JavaScript applications. When webpack processes your application, it recursively builds a dependency graph that includes every module your application needs, then packages all of those modules into a small number of bundles - often only one - to be loaded by the browser.
+
+---
+
+### Install Foreman
+#### Foreman
+Foreman can help manage multiple processes that your Rails app depends upon when running in development. It also provides an export command to move them into production.  
+http://railscasts.com/episodes/281-foreman
 
 ---
 
@@ -41,6 +50,10 @@ Now using node v8.1.3 (npm v5.0.3)
 Creating default alias: default -> node (-> v8.1.3)
 ```
 
+---
+
+### Install Version 2.3.0 of Ruby 
+#### [The Basics of RVM](https://rvm.io/rvm/basics)
 #### $ `nvm alias default node`
 `nvm alias default node`
 
