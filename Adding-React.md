@@ -1,4 +1,12 @@
 []() | []() | [](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-3-code-walkthrough)
+
+---
+
+## After researching the different ways one can add React to an app I decided on using the React-on Rails Gem
+So our app will be a React Ruby and Webpack on Rails app
+
+---
+
 #### [YARN](https://yarnpkg.com/en/)   
 fast, reliable, and secure dependency management  
 [Yarn Installation](https://yarnpkg.com/lang/en/docs/install/)  
@@ -11,17 +19,15 @@ webpack is a module bundler for modern JavaScript applications. When webpack pro
 Foreman can help manage multiple processes that your Rails app depends upon when running in development. It also provides an export command to move them into production.  
 http://railscasts.com/episodes/281-foreman
 
-React Ruby and Webpack on Rails
-
 #### [The Basics of RVM](https://rvm.io/rvm/basics)
----
-
-## After researching the different ways one can add React to an app I decided on using the React-on Rails Gem
-#### [React On Rails Tutorial Series, Part 1, History and Motivation](https://www.youtube.com/watch?v=F4oymbUHvoY)
 
 ---
 
-#### [React On Rails Tutorial Series, Part 2, Basic Tutorial Walkthrough](https://www.youtube.com/watch?v=_bjScw60FBk&feature=youtu.be)
+## [React On Rails Tutorial Series, Part 1, History and Motivation](https://www.youtube.com/watch?v=F4oymbUHvoY)
+
+---
+
+## [React On Rails Tutorial Series, Part 2, Basic Tutorial Walkthrough](https://www.youtube.com/watch?v=_bjScw60FBk&feature=youtu.be)
 #### https://shakacode.gitbooks.io/react-on-rails/content/docs/tutorial.html
 
 ---
