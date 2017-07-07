@@ -1,1 +1,1 @@
-## [API Keys and Secrets](https://github.com/CodingForProduct/LoveLA/wiki/API-Keys-and-Secrets)  | [Adding React](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React) 
+## [API Keys and Secrets](https://github.com/CodingForProduct/LoveLA/wiki/API-Keys-and-Secrets)  | [React-on-Rails Gem](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React) | [React-rails gem]()
