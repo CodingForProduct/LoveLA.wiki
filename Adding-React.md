@@ -2,6 +2,10 @@
 
 ---
 
+https://www.fullstackreact.com/articles/how-to-get-create-react-app-to-work-with-your-rails-api/
+
+---
+
 ## After researching the different ways one can add React to an app I decided on using the React-on Rails Gem
 So our app will be a React Ruby and Webpack on Rails app
 
