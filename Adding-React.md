@@ -300,23 +300,48 @@ coverage
 ### 
 **`config/initializers/react_on_rails.rb`**
 ```
-
+  config.webpack_generated_files = %w( webpack-bundle.js )
 ```
 
 
 ---
 
 ### 
-**``**
+**`client/webpack.config.js`**
 ```
+  output: {
+    // Name comes from the entry section.
+    filename: '[name]-[hash].js',
+
+    // Leading slash is necessary
+    publicPath: `/${webpackPublicOutputDir}`,
+    path: webpackOutputPath,
+  },
 ```
 
+#### Does it need to change to this...? like it is in the video
+```
+output: {  
+  filename: 'webpack-bundle.js,  
+  path: '../app/assets/webpack',
+}
+```
+
+---
+
+### 
+**`config/intializers/assets.rb`**
+```
+Rails.application.config.assets.version = '1.0'
++ Rails.application.config.assets.paths << Rails.root.join("app", "assets", "webpack")
+```
 
 ---
 
 ### 
 **``**
 ```
+
 ```
 
 
