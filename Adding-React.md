@@ -1,4 +1,4 @@
-[]() | []() | [](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-3-code-walkthrough)
+Tutorials - [Part 1]() | [Part 2]() | [Part 3](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-3-code-walkthrough)
 
 ---
 
