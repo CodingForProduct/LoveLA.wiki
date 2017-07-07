@@ -1,7 +1,8 @@
 ## [react-rails gem](https://rubygems.org/gems/react-rails/versions/1.7.1)
 
 ### Tutorial
-https://www.youtube.com/watch?v=CbdgaHCkfnw
+[Part2](https://www.youtube.com/watch?v=CbdgaHCkfnw)
+[Part3](https://www.youtube.com/watch?v=uIJ3-H2O6HA)
 
 ### [Documentation](https://github.com/reactjs/react-rails)
 
