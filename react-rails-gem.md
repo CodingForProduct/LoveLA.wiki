@@ -1,11 +1,11 @@
-[react-rails gem](https://rubygems.org/gems/react-rails/versions/1.7.1)
+## [react-rails gem](https://rubygems.org/gems/react-rails/versions/1.7.1)
 
+### Tutorial
 https://www.youtube.com/watch?v=CbdgaHCkfnw
 
+### [Documentation](https://github.com/reactjs/react-rails)
 
-http://www.rubydoc.info/gems/react-rails/1.7.1
-
-### Add react-rails to your gemfile:
+### Add **react-rails** to your `Gemfile`
 `gem 'react-rails'`
 
 ### And install:
@@ -23,6 +23,7 @@ http://www.rubydoc.info/gems/react-rails/1.7.1
 //= require react_ujs
 //= require components
 ```
+
 
 
 
