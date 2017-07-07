@@ -338,6 +338,25 @@ Rails.application.config.assets.version = '1.0'
 
 ---
 
+
+## Ahhhh Now I am getting this error...
+```
+$ foreman start -f Procfile.dev
+/home/vagrant/.rvm/rubies/ruby-2.3.0/lib/ruby/2.3.0/rubygems/specification.rb:2158:in `method_missing': undefined method `this' for #<Gem::Specification:0x114cfe8 foreman-0.84.0> (NoMethodError)
+	from /home/vagrant/.rvm/rubies/ruby-2.3.0/lib/ruby/2.3.0/rubygems/specification.rb:1057:in `find_active_stub_by_path'
+	from /home/vagrant/.rvm/rubies/ruby-2.3.0/lib/ruby/2.3.0/rubygems/core_ext/kernel_require.rb:64:in `require'
+	from /home/vagrant/.rvm/gems/ruby-2.3.0/gems/foreman-0.84.0/bin/foreman:5:in `<top (required)>'
+	from /home/vagrant/.rvm/gems/ruby-2.3.0/bin/foreman:23:in `load'
+	from /home/vagrant/.rvm/gems/ruby-2.3.0/bin/foreman:23:in `<main>'
+	from /home/vagrant/.rvm/gems/ruby-2.3.0/bin/ruby_executable_hooks:15:in `eval'
+	from /home/vagrant/.rvm/gems/ruby-2.3.0/bin/ruby_executable_hooks:15:in `<main>'
+
+```
+$ gem install foreman
+Successfully installed foreman-0.84.0
+1 gem installed
+
+I run it again and same error.
 ### 
 **``**
 ```
