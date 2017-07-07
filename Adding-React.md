@@ -1,4 +1,4 @@
-Tutorials - [Part 1](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-1-history-and-motivation) | [Part 2](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-2-basic-tutorial-walkthrough) | [Part 3](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-3-code-walkthrough)
+## Tutorials - [Part 1](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-1-history-and-motivation) | [Part 2](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-2-basic-tutorial-walkthrough) | [Part 3](https://github.com/CodingForProduct/LoveLA/wiki/Adding-React#react-on-rails-tutorial-series-part-3-code-walkthrough)
 
 ---
 
