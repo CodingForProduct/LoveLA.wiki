@@ -322,7 +322,7 @@ coverage
 #### Does it need to change to this...? like it is in the video
 ```
 output: {  
-  filename: 'webpack-bundle.js,  
+  filename: 'webpack-bundle.js',  
   path: '../app/assets/webpack',
 }
 ```
