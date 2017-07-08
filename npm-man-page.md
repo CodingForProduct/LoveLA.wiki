@@ -1,6 +1,8 @@
 ### [npm](https://docs.npmjs.com//)
 A JavaScript package manager.  
-Use npm to install, share, and distribute code; manage dependencies in your projects; and share & receive feedback with others.
+Use npm to install, share, and distribute code;  
+manage dependencies in your projects;  
+and share & receive feedback with others.
 
 ---
 
