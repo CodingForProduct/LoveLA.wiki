@@ -99,3 +99,50 @@ $ `npm install gulp-clean-css --save-dev`
 
 $ npm update -g minimatch@3.0.2
 $ npm update -g graceful-fs@^4.0.0
+
+How do I fix these?
+
+
+---
+
+### Create, migrate, and seed our API's database:
+$ `bundle exec rake db:create db:migrate db:seed`
+
+### Boot from the top-level directory
+$ `rake start`
+
+Your browser should open localhost:3000 automagically.  
+Behold, the most advanced and nutritious interface V8 has ever rendered.
+
+### This is what returned when I ran `rake start`
+$ `rake start`
+```
+20:26:16 web.1  | started with pid 8337
+20:26:16 api.1  | started with pid 8338
+20:26:18 web.1  | 
+20:26:18 web.1  | > lookup-client@0.1.0 start /vagrant/food-lookup/client
+20:26:18 web.1  | > react-scripts start
+20:26:18 web.1  | 
+20:26:18 web.1  | sh: 1: react-scripts: not found
+20:26:18 web.1  | npm ERR! file sh
+20:26:18 web.1  | npm ERR! code ELIFECYCLE
+20:26:18 web.1  | npm ERR! errno ENOENT
+20:26:18 web.1  | npm ERR! syscall spawn
+20:26:18 web.1  | npm ERR! lookup-client@0.1.0 start: `react-scripts start`
+20:26:18 web.1  | npm ERR! spawn ENOENT
+20:26:18 web.1  | npm ERR! 
+20:26:18 web.1  | npm ERR! Failed at the lookup-client@0.1.0 start script.
+20:26:18 web.1  | npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
+20:26:18 web.1  | npm WARN Local package.json exists, but node_modules missing, did you mean to install?
+20:26:18 web.1  | 
+20:26:18 web.1  | npm ERR! A complete log of this run can be found in:
+20:26:18 web.1  | npm ERR!     /home/vagrant/.npm/_logs/2017-07-08T20_26_18_644Z-debug.log
+20:26:19 web.1  | exited with code 1
+20:26:19 system | sending SIGTERM to all processes
+20:26:19 api.1  | terminated by SIGTERM
+```
+
+---
+
+### [npm man pages](https://github.com/CodingForProduct/LoveLA/wiki/npm-man-page)
+
