@@ -4,6 +4,7 @@ Use npm to install, share, and distribute code; manage dependencies in your proj
 
 ---
 
+```
 Usage: npm <command>
 
 where <command> is one of:
@@ -16,13 +17,14 @@ where <command> is one of:
     search, set, shrinkwrap, star, stars, start, stop, t, team,
     test, tst, un, uninstall, unpublish, unstar, up, update, v,
     version, view, whoami
+```
 
 ---
 
-$ npm -l
-
-Usage: npm <command>
+### $ npm -l
 ```
+Usage: npm <command>
+
 where <command> is one of:
 
     access       npm access public [<package>]
