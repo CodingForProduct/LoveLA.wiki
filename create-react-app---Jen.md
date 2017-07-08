@@ -102,7 +102,6 @@ $ npm update -g graceful-fs@^4.0.0
 
 How do I fix these?
 
-
 ---
 
 ### Create, migrate, and seed our API's database:
@@ -157,6 +156,11 @@ See: 6fcbf43
 
 Plus there's already a comment regarding this on that commit:  
 6fcbf43#commitcomment-22596505
-```
+
 https://github.com/Semantic-Org/Semantic-UI/issues/5479
 I urge you to use 2.2.10 instead of 2.2.7
+```
+
+# AWESOME!!
+I ran rake start and it ran!
+
