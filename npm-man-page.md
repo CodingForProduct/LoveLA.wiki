@@ -1,71 +1,21 @@
-### npm
-+ access
-+ adduser
-+ bin
-+ bugs
-+ c
-+ cache
-+ completion
-+ config
-+ ddp
-+ dedupe
-+ deprecate
-+ dist-tag
-+ docs
-+ doctor
-+ edit
-+ explore
-+ get
-+ help
-+ help-search
-+ i
-+ init
-+ install
-+ install-test
-+ it
-+ link
-+ list
-+ ln
-+ login
-+ logout
-+ ls
-+ outdated
-+ owner
-+ pack
-+ ping
-+ prefix
-+ prune
-+ publish
-+ rb
-+ rebuild
-+ repo
-+ restart
-+ root
-+ run
-+ run-script
-+ s
-+ se
-+ search
-+ set
-+ shrinkwrap
-+ star
-+ stars
-+ start
-+ stop
-+ t
-+ team
-+ test
-+ tst
-+ un
-+ uninstall
-+ unpublish
-+ unstar
-+ up
-+ update
-+ v
-+ version
-+ view
-+ whoami
+### [npm](https://docs.npmjs.com//)
+A JavaScript package manager.  
+Use npm to install, share, and distribute code; manage dependencies in your projects; and share & receive feedback with others.
+
+---
+
+Usage: npm <command>
+
+where <command> is one of:
+    access, adduser, bin, bugs, c, cache, completion, config,
+    ddp, dedupe, deprecate, dist-tag, docs, doctor, edit,
+    explore, get, help, help-search, i, init, install,
+    install-test, it, link, list, ln, login, logout, ls,
+    outdated, owner, pack, ping, prefix, prune, publish, rb,
+    rebuild, repo, restart, root, run, run-script, s, se,
+    search, set, shrinkwrap, star, stars, start, stop, t, team,
+    test, tst, un, uninstall, unpublish, unstar, up, update, v,
+    version, view, whoami
 
 ---
 
