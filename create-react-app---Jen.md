@@ -256,6 +256,17 @@ It's the "black box" which contains the essentials:
 ### To see it in action, we can run npm start from inside of this folder:
 
 #### $ `cd client && npm start`
+```
+Compiled successfully!
+
+You can now view client in the browser.
+
+  Local:            http://localhost:3000/
+  On Your Network:  http://10.0.2.15:3000/
+
+Note that the development build is not optimized.
+To create a production build, use yarn build.
+```
 
 This will launch a Webpack dev server and should also open http://localhost:3000/ in your browser
 
@@ -267,23 +278,34 @@ Understanding this requires getting down to The Rub.
 
 ## The Rub ™
 
-Webpack is a JavaScript bundler. You might have many different JavaScript modules, like React components and Redux reducers, strewn across many different files. Webpack rolls these up into one gigantic "bundle." Think of the bundle as a combination of a vanilla index.html that includes a file bundle.js. This JavaScript file is one big, long file with every line of JavaScript that your app depends on, all shoved into one location. This single file will contain browser-ready JavaScript as Babel will have already worked its transpiling magic.
+Webpack is a JavaScript bundler. You might have many different JavaScript modules, like React components and Redux reducers, strewn across many different files. Webpack rolls these up into one gigantic "bundle." Think of the bundle as a combination of a vanilla `index.html` that includes a file `bundle.js`. This JavaScript file is one big, long file with every line of JavaScript that your app depends on, all shoved into one location. This single file will contain browser-ready JavaScript as Babel will have already worked its transpiling magic.
 
-You can instruct Webpack you would like it to produce this bundle. create-react-app inserts a build command into package.json:
+You can instruct Webpack that you would like it to produce this bundle.  
+`create-react-app` inserts a `build` command into `package.json`:
 
-$ npm run build
+#### $ `npm run build`
 
-This command kicks off Webpack and Webpack spits out a bundle. You could then serve the index.html from that bundle wherever you'd like.
+This command kicks off Webpack and Webpack spits out a bundle.  
+You could then serve the `index.html` from that bundle wherever you'd like.
 
-So, we could use Webpack to generate this bundle. And we could have our API server serve the static asset index.html. We'd run the build command inside client/ and out would come the magic build folder. We could then serve this folder with our API server.
+### We could do this ( but we aren't going to )
+> We *could* use Webpack to generate this bundle.  
+> And we *could* have our API server serve the static asset `index.html`.  
+> We'd run the `build` command inside `client/ ` 
+> And out would come the magic `build` folder.  
+> We *could* then serve this folder with our API server.
 
-And it would work. And we might even be happy about it.
+#### It would work and we might even be happy about it.
 
-However, there's a better approach: You can have Webpack boot a little Node server to serve the bundle. This means that when you make updates to your JavaScript/assets, you don't have to re-build and re-load — you just hit the server again to get the latest bundle. This workflow enables hot reloading, where your web app will reload itself when assets change, saving your modifier+R keys from a significant amount of wear.
+### However, there's a better approach
+You can have Webpack boot a little Node server to serve the bundle. This means that when you make updates to your `JavaScript/assets`, you don't have to re-build and re-load — you just hit the server again to get the latest bundle. This workflow enables hot reloading, where your web app will reload itself when assets change, saving your modifier+R keys from a significant amount of wear.
 
-In fact, if you run npm run build you'll find that this command is intended for production use. It does all kinds of optimization that can be time consuming — aggravating when you're quickly iterating in development. Booting a Webpack dev server is the way to go.
+In fact, if you run `npm run build` you'll find that this command is intended for production use. It does all kinds of optimization that can be time consuming — aggravating when you're quickly iterating in development. Booting a Webpack dev server is the way to go.
 
-    In production, we'll use npm run build to create our static bundle. We can then throw that bundle anywhere (like S3), independent of the API server. We'll explore this process in the next post.
+## In production
+we'll use `npm run build` to create our static bundle.  
+We can then throw that bundle anywhere (like S3), independent of the API server.  
+We'll explore this process in the next post.
 
 So the user will direct their browser to localhost:3000, hitting the Webpack dev server. But then how will the React app communicate with our API server?
 
