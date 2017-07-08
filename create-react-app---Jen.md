@@ -179,14 +179,22 @@ http://33.33.33.33:3001/api/food?q=hash+browns
 ## build the front-end application
 https://www.fullstackreact.com/articles/how-to-get-create-react-app-to-work-with-your-rails-api/#here-we-go
 
-When I ran:
-$ `create-react-app client`  
-I received:    
+### Ensure that you have `create-react-app` installed globally:
+
+#### $ `npm i -g create-react-app`
+
+And then at the top-level directory of the project we'll create our client app.  
+We want the React app to be in a folder called client,  
+so we'll just use that name in the **create-react-app** command:
+
+#### $ `create-react-app client`  
+**When I ran this I received this:**    
 `fsevents@1.1.2" The platform "linux" is incompatible with this module`
 
-I Googled it:  
+**I Googled it:**  
 https://github.com/yarnpkg/yarn/issues/1285  
-run $ `yarn install --production`
+**Run:**  
+#### $ `yarn install --production`
 ```
 $ yarn install --production
 yarn install v0.27.5
@@ -198,3 +206,49 @@ info No lockfile found.
 success Saved lockfile.
 Done in 1.04s.
 ```
+
+### This creates a new directory with the following file structure:
+### $ `ls -1F client`
+```
+node_modules/
+package.json
+public/
+README.md
+src/
+yarn.lock
+```
+
+Taking a look at client/package.json, we note a single dev dependency and react and react-dom under dependencies
+### Mine looks like this (different from the tutorial)
+**`client/package.json`**
+```
+{
+  "name": "client",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react": "^15.6.1",
+    "react-dom": "^15.6.1",
+    "react-scripts": "1.0.10"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  }
+}
+```
+
+## What, exactly, is react-scripts?
+### react-scripts
+
+**react-scripts** is an NPM package specifically for use with create-react-app.  
+It's the "black box" which contains the essentials:
+
++ Dependencies
+    + Like Babel, ESLint, and Webpack.
++ Configuration
+    + Config files for Webpack, Babel and ESLint, both for development and production.
++ Scripts
+    + For instance, the command react-scripts start runs a script shipped with this package. It's responsible for ultimately booting the Webpack development server.
