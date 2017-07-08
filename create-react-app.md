@@ -25,7 +25,38 @@ README.md
 test/
 vendor/
 ```
-This is where the server lives (aptly, server.js). Inside of the db folder is a sqlite database containing the nutrition data. The package.json in this folder specifies the dependencies for the server.
+
+This is where the server lives (aptly, server.js). 
+
+Inside of the db folder is a sqlite database containing the nutrition data. **`db/development.sqlite3`**
+
+The package.json in this folder specifies the dependencies for the server.
+**`client/package.json`**
+```
+{
+  "name": "lookup-client",
+  "version": "0.1.0",
+  "private": true,
+  "proxy": "http://localhost:3001/",
+  "devDependencies": {
+    "enzyme": "2.4.1",
+    "react-addons-test-utils": "15.4.0",
+    "react-scripts": "0.8.5"
+  },
+  "dependencies": {
+    "babel-plugin-transform-class-properties": "6.22.0",
+    "react": "15.4.0",
+    "react-dom": "15.4.0",
+    "semantic-ui": "2.2.7"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  }
+}
+```
 
 ## I don't see server.js
 Searching 1209 files for "server.js"  
@@ -39,6 +70,10 @@ semantic/
 semantic.json
 src/
 ```
+
+We have a Gemfile at the root of our app and a package.json in the client directory.   
+The client and the server specify their own dependencies independently.   
+For all intents and purposes, they are **two completely separate apps** that could exist in their own discrete git repos.
 
 ### Let's install the dependencies for both:
 Describe what is this doing
