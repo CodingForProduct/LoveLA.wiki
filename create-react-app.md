@@ -146,3 +146,17 @@ $ `rake start`
 
 ### [npm man pages](https://github.com/CodingForProduct/LoveLA/wiki/npm-man-page)
 
+### Wrench is a dependency that is messing up the semantic-ui
+**`client/package.json`**  
+   change `"semantic-ui": "2.2.7"` to `"semantic-ui": "2.2.10"`
+
+```
+Wrench Dependency from derekslife was removed in 2.2.8
+
+See: 6fcbf43
+
+Plus there's already a comment regarding this on that commit:  
+6fcbf43#commitcomment-22596505
+```
+https://github.com/Semantic-Org/Semantic-UI/issues/5479
+I urge you to use 2.2.10 instead of 2.2.7
