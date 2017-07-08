@@ -162,5 +162,39 @@ I urge you to use 2.2.10 instead of 2.2.7
 ```
 
 # AWESOME!!
-I ran rake start and it ran!
+I ran $ `rake start` and it ran!
 
+---
+
+## Onward - Understand how this endpoint works
+https://www.fullstackreact.com/articles/how-to-get-create-react-app-to-work-with-your-rails-api/#option-1-use-the-starting-point-branch
+
+### $ `bundle exec rails s -p 3001 -b 33.33.33.33`
+
+http://33.33.33.33:3001/api/food?q=hash+browns
+```
+[{"description":"Fast foods, potatoes, hash browns, rnd pieces or patty","kcal":272.0,"fat_g":16.03,"carbohydrate_g":28.88,"protein_g":2.58},{"description":"Chick-fil-a, hash browns","kcal":301.0,"fat_g":17.36,"carbohydrate_g":30.51,"protein_g":3.0},{"description":"Denny's, hash browns","kcal":197.0,"fat_g":8.75,"carbohydrate_g":26.59,"protein_g":2.49},{"description":"Restaurant, family style, hash browns","kcal":197.0,"fat_g":8.75,"carbohydrate_g":26.59,"protein_g":2.49}]
+```
+
+## build the front-end application
+https://www.fullstackreact.com/articles/how-to-get-create-react-app-to-work-with-your-rails-api/#here-we-go
+
+When I ran:
+$ `create-react-app client`  
+I received:    
+`fsevents@1.1.2" The platform "linux" is incompatible with this module`
+
+I Googled it:  
+https://github.com/yarnpkg/yarn/issues/1285  
+run $ `yarn install --production`
+```
+$ yarn install --production
+yarn install v0.27.5
+info No lockfile found.
+[1/4] Resolving packages...
+[2/4] Fetching packages...
+[3/4] Linking dependencies...
+[4/4] Building fresh packages...
+success Saved lockfile.
+Done in 1.04s.
+```
