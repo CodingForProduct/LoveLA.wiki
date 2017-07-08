@@ -4,6 +4,8 @@ Use npm to install, share, and distribute code; manage dependencies in your proj
 
 ---
 
+### $ `npm -help`
+
 ```
 Usage: npm <command>
 
@@ -21,7 +23,7 @@ where <command> is one of:
 
 ---
 
-### $ npm -l
+### $ `npm -l`
 ```
 Usage: npm <command>
 
