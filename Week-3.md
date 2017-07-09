@@ -20,7 +20,8 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 Chrome Dev Tools](https://www.udemy.com/devtools-2017-the-basics-of-chrome-developer-tools/
 [JSON Web Token](https://jwt.io/)
-[]()
+http://leafletjs.com/
+[Mashape]()
 []()
 []()
 []()
