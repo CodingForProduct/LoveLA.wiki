@@ -18,6 +18,8 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 + [Links to slides]()
 + [Links from the slides]()
 
+https://www.udemy.com/devtools-2017-the-basics-of-chrome-developer-tools/
+
 ### Goals for the Week
 - [ ] Pick an external data source if needed
 - [ ] Pick a authentication strategy if needed
