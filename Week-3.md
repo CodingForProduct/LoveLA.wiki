@@ -22,11 +22,12 @@ Chrome Dev Tools](https://www.udemy.com/devtools-2017-the-basics-of-chrome-devel
 [JSON Web Token](https://jwt.io/)
 http://leafletjs.com/
 [Mashape]()
+[Hide Secrets](https://launchschool.com/blog/managing-environment-configuration-variables-in-rails)
 []()
 []()
 []()
 []()
-[]()
+Add
 
 ### Goals for the Week
 - [ ] Pick an external data source if needed
