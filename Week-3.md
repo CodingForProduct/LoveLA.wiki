@@ -11,7 +11,7 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 ### Lectures
 1. Intro to responsive design
-1. Intro to authentication/ authorization
+1. Intro to authentication/ authorization [Slides](https://docs.google.com/presentation/d/1FZbfMbvcbRgXWb51Fl0GV0pCptrQAErlO6_kkbilv2c/edit?usp=sharing)
 1. Intro to APIs
 1. Overview of deployment and options - Nihara
 1. Intro to Analytics - Lara Fedoroff
