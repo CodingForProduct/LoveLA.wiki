@@ -23,11 +23,6 @@ Chrome Dev Tools](https://www.udemy.com/devtools-2017-the-basics-of-chrome-devel
 http://leafletjs.com/
 [Mashape]()
 [Hide Secrets](https://launchschool.com/blog/managing-environment-configuration-variables-in-rails)
-[]()
-[]()
-[]()
-[]()
-Add
 
 ### Goals for the Week
 - [ ] Pick an external data source if needed
@@ -35,16 +30,31 @@ Add
 - [ ] Deploy the app
 - [ ] User test your feature from week 2 if needed
 
-
-### Goal for Monday
-- [] 
-
 ---
 
 ## MONDAY, July 10, 2017
+Jen
+Working on the styles  
+### Media Queries
+Bootstrap 3 is a mobile-first front-end framework.  
++ http://getbootstrap.com/css/  
++ https://v4-alpha.getbootstrap.com/layout/overview/
+### Z-index
+Several Bootstrap components utilize z-index, the CSS property that helps control layout by providing a third axis to arrange content. We utilize a default z-index scale in Bootstrap that’s been designed to properly layer navigation, tooltips and popovers, modals, and more.
 
+$zindex-dropdown-backdrop:  990 !default;
+$zindex-navbar:            1000 !default;
+$zindex-dropdown:          1000 !default;
+$zindex-fixed:             1030 !default;
+$zindex-sticky:            1030 !default;
+$zindex-modal-backdrop:    1040 !default;
+$zindex-modal:             1050 !default;
+$zindex-popover:           1060 !default;
+$zindex-tooltip:           1070 !default;
 
-
+### Links
+@link-color 
+:hover
 ---
 
 ## TUESDAY, July 11, 2017
