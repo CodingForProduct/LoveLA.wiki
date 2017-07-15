@@ -8,4 +8,4 @@
 1. [Resources](https://github.com/CodingForProduct/LoveLA/wiki/Resources) 
 1. [Research](https://github.com/CodingForProduct/LoveLA/wiki/Research) 
 1. [Presentations](https://github.com/CodingForProduct/LoveLA/wiki/Presentations) 
-1. [Stuff we learned]()
+1. [Cool Stuff We Learned](https://github.com/CodingForProduct/LoveLA/wiki/Cool-Stuff-We-Learned) 
