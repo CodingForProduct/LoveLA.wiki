@@ -27,3 +27,34 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 #### Venetya 
 + Idea for slogan: `Ditch the gridlock with LA Metro Rail! Fall in love with LA!` 
 + Travis integration 
+
+---
+
+## TUESDAY, July 18, 2017
+
+
+---
+
+## WEDNESDAY, July 19, 2017
+
+
+---
+
+## THURSDAY, July 20, 2017
+
+
+
+
+---
+
+## FRIDAY, July 21, 2017
+
+
+
+---
+
+## SATURDAY, July 22, 2017
+
+
+
+---
