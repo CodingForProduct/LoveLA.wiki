@@ -50,3 +50,6 @@ https://github.com/typicode/json-server
 + http://thesource.metro.net/2015/08/05/results-of-metros-latest-customer-
 survey/ 
 + https://www.metro.net/news/research/
+
+### Palm Tree Image
+[Embedded Getty Image](https://github.com/CodingForProduct/LoveLA/issues/15)  
