@@ -1,5 +1,5 @@
 # [Coding For Product](https://github.com/CodingForProduct/cfp_website) 
-## Week 1 - July 16 / 22
+## Week 4 - July 16 / 22
 
 SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 -------|--------|---------|-----------|----------|--------|----------
