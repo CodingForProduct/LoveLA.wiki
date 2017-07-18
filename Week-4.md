@@ -19,7 +19,7 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 ---
 
-## MONDAY, July 10, 2017
+## MONDAY, July 17, 2017
 #### Jen  
 + Integration Tests  
 + Options Page (search term for Yelp) 
