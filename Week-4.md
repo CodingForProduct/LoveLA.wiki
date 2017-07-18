@@ -7,7 +7,7 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 ---
 
-## SUNDAY, July 9th, 2017
+## SUNDAY, July 16th, 2017
 
 ### Lectures
 
@@ -19,4 +19,11 @@ SUNDAY | MONDAY | TUESDAY | WEDNESDAY | THURSDAY | FRIDAY | SATURDAY
 
 ---
 
+## MONDAY, July 10, 2017
+Jen
+Integration Tests  
+Options Page (search term for Yelp)
+
+Venetya
 Idea for slogan: `Ditch the gridlock with LA Metro Rail! Fall in love with LA!` 
+Travis integration
