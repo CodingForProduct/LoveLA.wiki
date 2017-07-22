@@ -7,6 +7,11 @@
 
 ---
 
+### Heroku command line in a nutshell
+http://makahiki.readthedocs.io/en/latest/developer-guide-heroku-in-a-nutshell.html
+
+---
+
 https://github.com/typicode/json-server
 
 ## Metro Rail
