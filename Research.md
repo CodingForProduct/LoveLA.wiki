@@ -3,3 +3,13 @@
 https://www.fullstackreact.com/articles/how-to-get-create-react-app-to-work-with-your-rails-api/
 6:07 PM
  wrench gem is out of date
+
+## Heroku Deployment and Secrets 
+#### Problem: How to collaborate
+1. cloned using heroku git:clone -a lovela 
+1. made sure I was up to date on master branch 
+1. deployed updates with git push heroku master 
+1. app did not work as expected because of missing environment variables 
+1. added env variables using heroku config:add CLIENT_SECRET=xxxxxx for every variable needed to access yelp api 
+1. redeployed using git push heroku master 
+1. deployment succeeded! 
