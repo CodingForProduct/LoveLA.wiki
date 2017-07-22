@@ -10,6 +10,6 @@ https://www.fullstackreact.com/articles/how-to-get-create-react-app-to-work-with
 1. made sure I was up to date on master branch 
 1. deployed updates with git push heroku master 
 1. app did not work as expected because of missing environment variables 
-1. added env variables using heroku config:add CLIENT_SECRET=xxxxxx for every variable needed to access yelp api 
+1. added env variables from the command line using heroku config:add CLIENT_SECRET=xxxxxx for every variable needed to access yelp api 
 1. redeployed using git push heroku master 
 1. deployment succeeded! 
