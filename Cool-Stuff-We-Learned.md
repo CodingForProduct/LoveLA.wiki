@@ -6,3 +6,5 @@
 ### Check routes from app url:
 ` http://localhost:3000/rails/info/routes `
 
+### Conditional viewing of debug params in UI output. Add this to the bottom of your view.  
+` <%= debug(params) if Rails.env.development? %> `
